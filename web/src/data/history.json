@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-01T16:00:33Z",
+  "updated": "2026-11-01T15:46:01Z",
   "months": {
     "2026-07": {
       "oncor": {
@@ -7545,6 +7545,1916 @@
           "octopus energy llc|octo simple 24": {
             "c": 16.0,
             "n": "Octopus Energy LLC \u2014 Octo Simple 24"
+          },
+          "atlantex power|luminous 36": {
+            "c": 17.5,
+            "n": "Atlantex Power \u2014 Luminous 36"
+          }
+        }
+      }
+    },
+    "2026-11": {
+      "oncor": {
+        "avg": 13.04,
+        "median": 13.0,
+        "cheapest": 10.1,
+        "honest": 88,
+        "plans": {
+          "gexa energy|gexa eco choice 3": {
+            "c": 10.1,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 3"
+          },
+          "frontier utilities|frontier power saver 3": {
+            "c": 10.1,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 3"
+          },
+          "companion energy|companion pro + perks 3": {
+            "c": 10.1,
+            "n": "Companion Energy \u2014 Companion Pro + Perks 3"
+          },
+          "spark energy llc|choose 3": {
+            "c": 11.1,
+            "n": "SPARK ENERGY LLC \u2014 Choose 3"
+          },
+          "energy texas|no bull 3": {
+            "c": 11.14,
+            "n": "Energy Texas \u2014 No Bull 3"
+          },
+          "rhythm|digital choice 3": {
+            "c": 11.14,
+            "n": "RHYTHM \u2014 Digital Choice 3"
+          },
+          "octopus energy|octo simple 3": {
+            "c": 11.18,
+            "n": "Octopus Energy \u2014 Octo Simple 3"
+          },
+          "payless power|ptc 3 month - postpaid": {
+            "c": 11.2,
+            "n": "PAYLESS POWER \u2014 PTC 3 Month - Postpaid"
+          },
+          "energy texas|no bull 6": {
+            "c": 11.24,
+            "n": "Energy Texas \u2014 No Bull 6"
+          },
+          "rhythm|digital choice 6": {
+            "c": 11.24,
+            "n": "RHYTHM \u2014 Digital Choice 6"
+          },
+          "octopus energy|octo simple 6": {
+            "c": 11.32,
+            "n": "Octopus Energy \u2014 Octo Simple 6"
+          },
+          "gexa energy|gexa eco choice 8": {
+            "c": 11.6,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 8"
+          },
+          "frontier utilities|frontier power saver 8": {
+            "c": 11.6,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 8"
+          },
+          "companion energy|companion + perks 8": {
+            "c": 11.6,
+            "n": "Companion Energy \u2014 Companion + Perks 8"
+          },
+          "veteran energy|basic 8": {
+            "c": 11.7,
+            "n": "Veteran Energy \u2014 Basic 8"
+          },
+          "express energy|speedy 8": {
+            "c": 11.7,
+            "n": "Express Energy \u2014 Speedy 8"
+          },
+          "budget power|no gimmicks 6": {
+            "c": 11.72,
+            "n": "Budget Power \u2014 No Gimmicks 6"
+          },
+          "varsity energy llc|homerun 8": {
+            "c": 11.8,
+            "n": "VARSITY ENERGY LLC \u2014 HOMERUN 8"
+          },
+          "abundance energy|confident renter 6": {
+            "c": 12.0,
+            "n": "Abundance Energy \u2014 Confident Renter 6"
+          },
+          "true power|true value 12": {
+            "c": 12.0,
+            "n": "TRUE POWER \u2014 True Value 12"
+          },
+          "octopus energy|octo simple 12": {
+            "c": 12.08,
+            "n": "Octopus Energy \u2014 Octo Simple 12"
+          },
+          "express energy|speedy 12": {
+            "c": 12.1,
+            "n": "Express Energy \u2014 Speedy 12"
+          },
+          "veteran energy|basic 12": {
+            "c": 12.1,
+            "n": "Veteran Energy \u2014 Basic 12"
+          },
+          "octopus energy|octo simple 14": {
+            "c": 12.12,
+            "n": "Octopus Energy \u2014 Octo Simple 14"
+          },
+          "rhythm|digital choice 12": {
+            "c": 12.14,
+            "n": "RHYTHM \u2014 Digital Choice 12"
+          },
+          "energy texas|no bull 12": {
+            "c": 12.14,
+            "n": "Energy Texas \u2014 No Bull 12"
+          },
+          "ap gas & electric (tx) llc|trueclassic 12": {
+            "c": 12.2,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 TrueClassic 12"
+          },
+          "varsity energy llc|touchdown 12": {
+            "c": 12.3,
+            "n": "VARSITY ENERGY LLC \u2014 TOUCHDOWN 12"
+          },
+          "budget power|no gimmicks 12": {
+            "c": 12.32,
+            "n": "Budget Power \u2014 No Gimmicks 12"
+          },
+          "budget power|no gimmicks 18": {
+            "c": 12.32,
+            "n": "Budget Power \u2014 No Gimmicks 18"
+          },
+          "gexa energy|gexa eco choice 12": {
+            "c": 12.4,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 12"
+          },
+          "frontier utilities|frontier power saver 12": {
+            "c": 12.4,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 12"
+          },
+          "companion energy|companion + perks 12": {
+            "c": 12.4,
+            "n": "Companion Energy \u2014 Companion + Perks 12"
+          },
+          "ap gas & electric (tx) llc|true classic 14": {
+            "c": 12.5,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 True Classic 14"
+          },
+          "abundance energy|confident renter 3": {
+            "c": 12.5,
+            "n": "Abundance Energy \u2014 Confident Renter 3"
+          },
+          "ae texas|smart secure 9": {
+            "c": 12.7,
+            "n": "AE TEXAS \u2014 Smart Secure 9"
+          },
+          "spark energy llc|choose 6": {
+            "c": 12.7,
+            "n": "SPARK ENERGY LLC \u2014 Choose 6"
+          },
+          "texans choice power llc|choose 6": {
+            "c": 12.7,
+            "n": "Texans Choice Power LLC \u2014 Choose 6"
+          },
+          "cirro energy|smart simple 8": {
+            "c": 12.76,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 8"
+          },
+          "cleansky energy|embrace green 6 - new customer special": {
+            "c": 12.8,
+            "n": "CleanSky Energy \u2014 Embrace Green 6 - New Customer Special"
+          },
+          "budget power|no gimmicks 24": {
+            "c": 12.9,
+            "n": "Budget Power \u2014 No Gimmicks 24"
+          },
+          "true power|true value 24": {
+            "c": 12.9,
+            "n": "TRUE POWER \u2014 True Value 24"
+          },
+          "constellation newenergy inc|simple switch 8": {
+            "c": 13.0,
+            "n": "CONSTELLATION NEWENERGY INC \u2014 Simple Switch 8"
+          },
+          "bkv energy|daisy 3": {
+            "c": 13.0,
+            "n": "BKV Energy \u2014 Daisy 3"
+          },
+          "true power|true value 36": {
+            "c": 13.0,
+            "n": "TRUE POWER \u2014 True Value 36"
+          },
+          "chariot energy|chariot choice 24": {
+            "c": 13.1,
+            "n": "CHARIOT ENERGY \u2014 Chariot Choice 24"
+          },
+          "varsity energy llc|touchdown 24": {
+            "c": 13.1,
+            "n": "VARSITY ENERGY LLC \u2014 TOUCHDOWN 24"
+          },
+          "budget power|no gimmicks 36": {
+            "c": 13.1,
+            "n": "Budget Power \u2014 No Gimmicks 36"
+          },
+          "spark energy llc|choose 12": {
+            "c": 13.1,
+            "n": "SPARK ENERGY LLC \u2014 Choose 12"
+          },
+          "texans choice power llc|choose 12": {
+            "c": 13.1,
+            "n": "Texans Choice Power LLC \u2014 Choose 12"
+          },
+          "southern federal power llc|sofed digital saver plus - 12": {
+            "c": 13.12,
+            "n": "SOUTHERN FEDERAL POWER LLC \u2014 SoFed Digital Saver Plus - 12"
+          },
+          "spark energy llc|choose 15": {
+            "c": 13.3,
+            "n": "SPARK ENERGY LLC \u2014 Choose 15"
+          },
+          "ap gas & electric (tx) llc|trueclassic 24": {
+            "c": 13.3,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 TrueClassic 24"
+          },
+          "bkv energy|daisy 9": {
+            "c": 13.3,
+            "n": "BKV Energy \u2014 Daisy 9"
+          },
+          "cirro energy|smart simple 12": {
+            "c": 13.36,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 12"
+          },
+          "chariot energy|chariot choice 36": {
+            "c": 13.4,
+            "n": "CHARIOT ENERGY \u2014 Chariot Choice 36"
+          },
+          "cleansky energy|embrace green 12 - new customer special": {
+            "c": 13.6,
+            "n": "CleanSky Energy \u2014 Embrace Green 12 - New Customer Special"
+          },
+          "octopus energy|octo simple 18": {
+            "c": 13.62,
+            "n": "Octopus Energy \u2014 Octo Simple 18"
+          },
+          "energy texas|no bull 24": {
+            "c": 13.64,
+            "n": "Energy Texas \u2014 No Bull 24"
+          },
+          "rhythm|digital choice 24": {
+            "c": 13.64,
+            "n": "RHYTHM \u2014 Digital Choice 24"
+          },
+          "champion energy services llc|champ saver-6": {
+            "c": 13.7,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-6"
+          },
+          "discount power|saver 8": {
+            "c": 13.76,
+            "n": "Discount Power \u2014 Saver 8"
+          },
+          "cirro energy|smart simple 24": {
+            "c": 13.76,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 24"
+          },
+          "bkv energy|daisy green 12": {
+            "c": 13.8,
+            "n": "BKV Energy \u2014 Daisy Green 12"
+          },
+          "bkv energy|daisy 12": {
+            "c": 13.8,
+            "n": "BKV Energy \u2014 Daisy 12"
+          },
+          "champion energy services llc|champ saver-12": {
+            "c": 13.9,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-12"
+          },
+          "cleansky energy|embrace green 24 - new customer special": {
+            "c": 13.9,
+            "n": "CleanSky Energy \u2014 Embrace Green 24 - New Customer Special"
+          },
+          "bkv energy|daisy 24": {
+            "c": 14.0,
+            "n": "BKV Energy \u2014 Daisy 24"
+          },
+          "cirro energy|smart simple 36": {
+            "c": 14.06,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 36"
+          },
+          "discount power|saver 11": {
+            "c": 14.36,
+            "n": "Discount Power \u2014 Saver 11"
+          },
+          "discount power|saver 12": {
+            "c": 14.36,
+            "n": "Discount Power \u2014 Saver 12"
+          },
+          "discount power|saver 18": {
+            "c": 14.36,
+            "n": "Discount Power \u2014 Saver 18"
+          },
+          "atlantex power|luminous 9": {
+            "c": 14.5,
+            "n": "Atlantex Power \u2014 Luminous 9"
+          },
+          "champion energy services llc|champ saver-24": {
+            "c": 14.5,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-24"
+          },
+          "ae texas|smart secure 36": {
+            "c": 14.5,
+            "n": "AE TEXAS \u2014 Smart Secure 36"
+          },
+          "energy texas|no bull 36": {
+            "c": 14.54,
+            "n": "Energy Texas \u2014 No Bull 36"
+          },
+          "rhythm|digital choice 36": {
+            "c": 14.54,
+            "n": "RHYTHM \u2014 Digital Choice 36"
+          },
+          "payless power|ptc 6 month - postpaid": {
+            "c": 14.7,
+            "n": "PAYLESS POWER \u2014 PTC 6 Month - Postpaid"
+          },
+          "discount power|saver 24": {
+            "c": 14.76,
+            "n": "Discount Power \u2014 Saver 24"
+          },
+          "payless power|ptc 12 month - postpaid": {
+            "c": 15.0,
+            "n": "PAYLESS POWER \u2014 PTC 12 Month - Postpaid"
+          },
+          "express energy|speedy 13": {
+            "c": 15.2,
+            "n": "Express Energy \u2014 Speedy 13"
+          },
+          "just energy|basics ptc - 24": {
+            "c": 15.5,
+            "n": "JUST ENERGY \u2014 Basics PTC - 24"
+          },
+          "just energy|basics ptc - 60": {
+            "c": 15.5,
+            "n": "JUST ENERGY \u2014 Basics PTC - 60"
+          },
+          "tara energy|basics ptc - 24": {
+            "c": 15.5,
+            "n": "TARA ENERGY \u2014 Basics PTC - 24"
+          },
+          "amigo energy|basics ptc - 24": {
+            "c": 15.5,
+            "n": "AMIGO ENERGY \u2014 Basics PTC - 24"
+          },
+          "tara energy|basics ptc - 36": {
+            "c": 15.5,
+            "n": "TARA ENERGY \u2014 Basics PTC - 36"
+          },
+          "amigo energy|basics ptc - 36": {
+            "c": 15.5,
+            "n": "AMIGO ENERGY \u2014 Basics PTC - 36"
+          },
+          "atlantex power|luminous 36": {
+            "c": 16.3,
+            "n": "Atlantex Power \u2014 Luminous 36"
+          }
+        }
+      },
+      "centerpoint": {
+        "avg": 12.86,
+        "median": 12.82,
+        "cheapest": 10.3,
+        "honest": 87,
+        "plans": {
+          "octopus energy|octo simple 3": {
+            "c": 10.3,
+            "n": "Octopus Energy \u2014 Octo Simple 3"
+          },
+          "gexa energy|gexa eco choice 3": {
+            "c": 10.32,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 3"
+          },
+          "companion energy|companion pro + perks 3": {
+            "c": 10.32,
+            "n": "Companion Energy \u2014 Companion Pro + Perks 3"
+          },
+          "frontier utilities|frontier power saver 3": {
+            "c": 10.32,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 3"
+          },
+          "rhythm|digital choice 3": {
+            "c": 10.54,
+            "n": "RHYTHM \u2014 Digital Choice 3"
+          },
+          "energy texas|no bull 3": {
+            "c": 10.54,
+            "n": "Energy Texas \u2014 No Bull 3"
+          },
+          "rhythm|digital choice 6": {
+            "c": 10.84,
+            "n": "RHYTHM \u2014 Digital Choice 6"
+          },
+          "energy texas|no bull 6": {
+            "c": 10.84,
+            "n": "Energy Texas \u2014 No Bull 6"
+          },
+          "octopus energy|octo simple 6": {
+            "c": 10.9,
+            "n": "Octopus Energy \u2014 Octo Simple 6"
+          },
+          "payless power|ptc 3 month - postpaid": {
+            "c": 11.12,
+            "n": "PAYLESS POWER \u2014 PTC 3 Month - Postpaid"
+          },
+          "budget power|no gimmicks 6": {
+            "c": 11.42,
+            "n": "Budget Power \u2014 No Gimmicks 6"
+          },
+          "gexa energy|gexa eco choice 8": {
+            "c": 11.42,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 8"
+          },
+          "frontier utilities|frontier power saver 8": {
+            "c": 11.42,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 8"
+          },
+          "companion energy|companion + perks 8": {
+            "c": 11.42,
+            "n": "Companion Energy \u2014 Companion + Perks 8"
+          },
+          "express energy|speedy 8": {
+            "c": 11.52,
+            "n": "Express Energy \u2014 Speedy 8"
+          },
+          "veteran energy|basic 8": {
+            "c": 11.52,
+            "n": "Veteran Energy \u2014 Basic 8"
+          },
+          "varsity energy llc|homerun 8": {
+            "c": 11.72,
+            "n": "VARSITY ENERGY LLC \u2014 HOMERUN 8"
+          },
+          "octopus energy|octo simple 12": {
+            "c": 11.8,
+            "n": "Octopus Energy \u2014 Octo Simple 12"
+          },
+          "true power|true value 12": {
+            "c": 11.82,
+            "n": "TRUE POWER \u2014 True Value 12"
+          },
+          "abundance energy|confident renter 6": {
+            "c": 11.86,
+            "n": "Abundance Energy \u2014 Confident Renter 6"
+          },
+          "octopus energy|octo simple 14": {
+            "c": 11.9,
+            "n": "Octopus Energy \u2014 Octo Simple 14"
+          },
+          "veteran energy|basic 12": {
+            "c": 11.92,
+            "n": "Veteran Energy \u2014 Basic 12"
+          },
+          "express energy|speedy 12": {
+            "c": 11.92,
+            "n": "Express Energy \u2014 Speedy 12"
+          },
+          "ap gas & electric (tx) llc|trueclassic 12": {
+            "c": 12.02,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 TrueClassic 12"
+          },
+          "energy texas|no bull 12": {
+            "c": 12.04,
+            "n": "Energy Texas \u2014 No Bull 12"
+          },
+          "rhythm|digital choice 12": {
+            "c": 12.04,
+            "n": "RHYTHM \u2014 Digital Choice 12"
+          },
+          "abundance energy|confident renter 3": {
+            "c": 12.12,
+            "n": "Abundance Energy \u2014 Confident Renter 3"
+          },
+          "budget power|no gimmicks 12": {
+            "c": 12.22,
+            "n": "Budget Power \u2014 No Gimmicks 12"
+          },
+          "budget power|no gimmicks 18": {
+            "c": 12.22,
+            "n": "Budget Power \u2014 No Gimmicks 18"
+          },
+          "varsity energy llc|touchdown 12": {
+            "c": 12.22,
+            "n": "VARSITY ENERGY LLC \u2014 TOUCHDOWN 12"
+          },
+          "constellation newenergy inc|simple switch 8": {
+            "c": 12.32,
+            "n": "CONSTELLATION NEWENERGY INC \u2014 Simple Switch 8"
+          },
+          "cleansky energy|embrace green 6 - new customer special": {
+            "c": 12.32,
+            "n": "CleanSky Energy \u2014 Embrace Green 6 - New Customer Special"
+          },
+          "cirro energy|smart simple 8": {
+            "c": 12.38,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 8"
+          },
+          "gexa energy|gexa eco choice 12": {
+            "c": 12.42,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 12"
+          },
+          "companion energy|companion + perks 12": {
+            "c": 12.42,
+            "n": "Companion Energy \u2014 Companion + Perks 12"
+          },
+          "ap gas & electric (tx) llc|true classic 14": {
+            "c": 12.42,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 True Classic 14"
+          },
+          "ae texas|smart secure 9": {
+            "c": 12.42,
+            "n": "AE TEXAS \u2014 Smart Secure 9"
+          },
+          "frontier utilities|frontier power saver 12": {
+            "c": 12.42,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 12"
+          },
+          "bkv energy|daisy 3": {
+            "c": 12.48,
+            "n": "BKV Energy \u2014 Daisy 3"
+          },
+          "spark energy llc|choose 6": {
+            "c": 12.52,
+            "n": "SPARK ENERGY LLC \u2014 Choose 6"
+          },
+          "texans choice power llc|choose 6": {
+            "c": 12.52,
+            "n": "Texans Choice Power LLC \u2014 Choose 6"
+          },
+          "true power|true value 24": {
+            "c": 12.58,
+            "n": "TRUE POWER \u2014 True Value 24"
+          },
+          "budget power|no gimmicks 24": {
+            "c": 12.72,
+            "n": "Budget Power \u2014 No Gimmicks 24"
+          },
+          "varsity energy llc|touchdown 24": {
+            "c": 12.82,
+            "n": "VARSITY ENERGY LLC \u2014 TOUCHDOWN 24"
+          },
+          "true power|true value 36": {
+            "c": 12.82,
+            "n": "TRUE POWER \u2014 True Value 36"
+          },
+          "southern federal power llc|sofed digital saver plus - 12": {
+            "c": 12.92,
+            "n": "SOUTHERN FEDERAL POWER LLC \u2014 SoFed Digital Saver Plus - 12"
+          },
+          "budget power|no gimmicks 36": {
+            "c": 12.92,
+            "n": "Budget Power \u2014 No Gimmicks 36"
+          },
+          "texans choice power llc|choose 12": {
+            "c": 13.02,
+            "n": "Texans Choice Power LLC \u2014 Choose 12"
+          },
+          "spark energy llc|choose 12": {
+            "c": 13.02,
+            "n": "SPARK ENERGY LLC \u2014 Choose 12"
+          },
+          "cirro energy|smart simple 12": {
+            "c": 13.08,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 12"
+          },
+          "ap gas & electric (tx) llc|trueclassic 24": {
+            "c": 13.12,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 TrueClassic 24"
+          },
+          "bkv energy|daisy 9": {
+            "c": 13.12,
+            "n": "BKV Energy \u2014 Daisy 9"
+          },
+          "spark energy llc|choose 15": {
+            "c": 13.22,
+            "n": "SPARK ENERGY LLC \u2014 Choose 15"
+          },
+          "cleansky energy|embrace green 12 - new customer special": {
+            "c": 13.28,
+            "n": "CleanSky Energy \u2014 Embrace Green 12 - New Customer Special"
+          },
+          "cirro energy|smart simple 10": {
+            "c": 13.28,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 10"
+          },
+          "champion energy services llc|champ saver-6": {
+            "c": 13.32,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-6"
+          },
+          "rhythm|digital choice 24": {
+            "c": 13.34,
+            "n": "RHYTHM \u2014 Digital Choice 24"
+          },
+          "energy texas|no bull 24": {
+            "c": 13.34,
+            "n": "Energy Texas \u2014 No Bull 24"
+          },
+          "constellation newenergy inc|simple switch 11": {
+            "c": 13.42,
+            "n": "CONSTELLATION NEWENERGY INC \u2014 Simple Switch 11"
+          },
+          "cirro energy|smart simple 24": {
+            "c": 13.48,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 24"
+          },
+          "cirro energy|smart simple 36": {
+            "c": 13.48,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 36"
+          },
+          "octopus energy|octo simple 18": {
+            "c": 13.5,
+            "n": "Octopus Energy \u2014 Octo Simple 18"
+          },
+          "cleansky energy|embrace green 24 - new customer special": {
+            "c": 13.56,
+            "n": "CleanSky Energy \u2014 Embrace Green 24 - New Customer Special"
+          },
+          "bkv energy|daisy 12": {
+            "c": 13.62,
+            "n": "BKV Energy \u2014 Daisy 12"
+          },
+          "bkv energy|daisy green 12": {
+            "c": 13.68,
+            "n": "BKV Energy \u2014 Daisy Green 12"
+          },
+          "champion energy services llc|champ saver-12": {
+            "c": 13.72,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-12"
+          },
+          "bkv energy|daisy 24": {
+            "c": 13.72,
+            "n": "BKV Energy \u2014 Daisy 24"
+          },
+          "rhythm|digital choice 36": {
+            "c": 14.1,
+            "n": "RHYTHM \u2014 Digital Choice 36"
+          },
+          "energy texas|no bull 36": {
+            "c": 14.1,
+            "n": "Energy Texas \u2014 No Bull 36"
+          },
+          "champion energy services llc|champ saver-24": {
+            "c": 14.12,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-24"
+          },
+          "discount power|saver 11": {
+            "c": 14.18,
+            "n": "Discount Power \u2014 Saver 11"
+          },
+          "discount power|saver 12": {
+            "c": 14.18,
+            "n": "Discount Power \u2014 Saver 12"
+          },
+          "discount power|saver 18": {
+            "c": 14.18,
+            "n": "Discount Power \u2014 Saver 18"
+          },
+          "trieagle energy lp|simple savings 12": {
+            "c": 14.18,
+            "n": "TRIEAGLE ENERGY LP \u2014 Simple Savings 12"
+          },
+          "atlantex power|luminous 9": {
+            "c": 14.22,
+            "n": "Atlantex Power \u2014 Luminous 9"
+          },
+          "payless power|ptc 6 month - postpaid": {
+            "c": 14.32,
+            "n": "PAYLESS POWER \u2014 PTC 6 Month - Postpaid"
+          },
+          "ae texas|smart secure 36": {
+            "c": 14.32,
+            "n": "AE TEXAS \u2014 Smart Secure 36"
+          },
+          "discount power|saver 24": {
+            "c": 14.48,
+            "n": "Discount Power \u2014 Saver 24"
+          },
+          "payless power|ptc 12 month - postpaid": {
+            "c": 14.72,
+            "n": "PAYLESS POWER \u2014 PTC 12 Month - Postpaid"
+          },
+          "express energy|speedy 13": {
+            "c": 14.82,
+            "n": "Express Energy \u2014 Speedy 13"
+          },
+          "just energy|basics ptc - 24": {
+            "c": 15.52,
+            "n": "JUST ENERGY \u2014 Basics PTC - 24"
+          },
+          "just energy|basics ptc - 60": {
+            "c": 15.52,
+            "n": "JUST ENERGY \u2014 Basics PTC - 60"
+          },
+          "amigo energy|basics ptc - 24": {
+            "c": 15.52,
+            "n": "AMIGO ENERGY \u2014 Basics PTC - 24"
+          },
+          "tara energy|basics ptc - 24": {
+            "c": 15.52,
+            "n": "TARA ENERGY \u2014 Basics PTC - 24"
+          },
+          "amigo energy|basics ptc - 36": {
+            "c": 15.52,
+            "n": "AMIGO ENERGY \u2014 Basics PTC - 36"
+          },
+          "tara energy|basics ptc - 36": {
+            "c": 15.52,
+            "n": "TARA ENERGY \u2014 Basics PTC - 36"
+          },
+          "atlantex power|luminous 36": {
+            "c": 16.12,
+            "n": "Atlantex Power \u2014 Luminous 36"
+          }
+        }
+      },
+      "aep-central": {
+        "avg": 11.87,
+        "median": 11.74,
+        "cheapest": 9.54,
+        "honest": 83,
+        "plans": {
+          "gexa energy|gexa eco choice 3": {
+            "c": 9.54,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 3"
+          },
+          "companion energy|companion pro + perks 3": {
+            "c": 9.54,
+            "n": "Companion Energy \u2014 Companion Pro + Perks 3"
+          },
+          "frontier utilities|frontier power saver 3": {
+            "c": 9.54,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 3"
+          },
+          "octopus energy|octo simple 3": {
+            "c": 9.7,
+            "n": "Octopus Energy \u2014 Octo Simple 3"
+          },
+          "spark energy llc|choose 3": {
+            "c": 9.78,
+            "n": "SPARK ENERGY LLC \u2014 Choose 3"
+          },
+          "rhythm|digital choice 3": {
+            "c": 9.82,
+            "n": "RHYTHM \u2014 Digital Choice 3"
+          },
+          "energy texas|no bull 3": {
+            "c": 9.82,
+            "n": "Energy Texas \u2014 No Bull 3"
+          },
+          "payless power|ptc 3 month - postpaid": {
+            "c": 10.32,
+            "n": "PAYLESS POWER \u2014 PTC 3 Month - Postpaid"
+          },
+          "rhythm|digital choice 6": {
+            "c": 10.32,
+            "n": "RHYTHM \u2014 Digital Choice 6"
+          },
+          "energy texas|no bull 6": {
+            "c": 10.32,
+            "n": "Energy Texas \u2014 No Bull 6"
+          },
+          "octopus energy|octo simple 6": {
+            "c": 10.46,
+            "n": "Octopus Energy \u2014 Octo Simple 6"
+          },
+          "gexa energy|gexa eco choice 8": {
+            "c": 10.54,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 8"
+          },
+          "frontier utilities|frontier power saver 8": {
+            "c": 10.54,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 8"
+          },
+          "companion energy|companion + perks 8": {
+            "c": 10.54,
+            "n": "Companion Energy \u2014 Companion + Perks 8"
+          },
+          "budget power|no gimmicks 6": {
+            "c": 10.64,
+            "n": "Budget Power \u2014 No Gimmicks 6"
+          },
+          "express energy|speedy 8": {
+            "c": 10.72,
+            "n": "Express Energy \u2014 Speedy 8"
+          },
+          "veteran energy|basic 8": {
+            "c": 10.72,
+            "n": "Veteran Energy \u2014 Basic 8"
+          },
+          "energy texas|no bull 12": {
+            "c": 11.02,
+            "n": "Energy Texas \u2014 No Bull 12"
+          },
+          "rhythm|digital choice 12": {
+            "c": 11.02,
+            "n": "RHYTHM \u2014 Digital Choice 12"
+          },
+          "abundance energy|confident renter 6": {
+            "c": 11.08,
+            "n": "Abundance Energy \u2014 Confident Renter 6"
+          },
+          "true power|true value 12": {
+            "c": 11.14,
+            "n": "TRUE POWER \u2014 True Value 12"
+          },
+          "veteran energy|basic 12": {
+            "c": 11.18,
+            "n": "Veteran Energy \u2014 Basic 12"
+          },
+          "express energy|speedy 12": {
+            "c": 11.18,
+            "n": "Express Energy \u2014 Speedy 12"
+          },
+          "octopus energy|octo simple 12": {
+            "c": 11.22,
+            "n": "Octopus Energy \u2014 Octo Simple 12"
+          },
+          "budget power|no gimmicks 12": {
+            "c": 11.24,
+            "n": "Budget Power \u2014 No Gimmicks 12"
+          },
+          "budget power|no gimmicks 18": {
+            "c": 11.24,
+            "n": "Budget Power \u2014 No Gimmicks 18"
+          },
+          "abundance energy|confident renter 3": {
+            "c": 11.24,
+            "n": "Abundance Energy \u2014 Confident Renter 3"
+          },
+          "ap gas & electric (tx) llc|trueclassic 12": {
+            "c": 11.28,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 TrueClassic 12"
+          },
+          "ap gas & electric (tx) llc|true classic 14": {
+            "c": 11.28,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 True Classic 14"
+          },
+          "octopus energy|octo simple 14": {
+            "c": 11.3,
+            "n": "Octopus Energy \u2014 Octo Simple 14"
+          },
+          "constellation newenergy inc|simple switch 8": {
+            "c": 11.32,
+            "n": "CONSTELLATION NEWENERGY INC \u2014 Simple Switch 8"
+          },
+          "gexa energy|gexa eco choice 12": {
+            "c": 11.34,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 12"
+          },
+          "companion energy|companion + perks 12": {
+            "c": 11.34,
+            "n": "Companion Energy \u2014 Companion + Perks 12"
+          },
+          "frontier utilities|frontier power saver 12": {
+            "c": 11.34,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 12"
+          },
+          "ae texas|smart secure 9": {
+            "c": 11.38,
+            "n": "AE TEXAS \u2014 Smart Secure 9"
+          },
+          "cleansky energy|embrace green 6 - new customer special": {
+            "c": 11.48,
+            "n": "CleanSky Energy \u2014 Embrace Green 6 - New Customer Special"
+          },
+          "cirro energy|smart simple 8": {
+            "c": 11.48,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 8"
+          },
+          "spark energy llc|choose 6": {
+            "c": 11.48,
+            "n": "SPARK ENERGY LLC \u2014 Choose 6"
+          },
+          "texans choice power llc|choose 6": {
+            "c": 11.48,
+            "n": "Texans Choice Power LLC \u2014 Choose 6"
+          },
+          "true power|true value 24": {
+            "c": 11.58,
+            "n": "TRUE POWER \u2014 True Value 24"
+          },
+          "bkv energy|daisy 3": {
+            "c": 11.64,
+            "n": "BKV Energy \u2014 Daisy 3"
+          },
+          "budget power|no gimmicks 24": {
+            "c": 11.74,
+            "n": "Budget Power \u2014 No Gimmicks 24"
+          },
+          "ap gas & electric (tx) llc|trueclassic 24": {
+            "c": 11.88,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 TrueClassic 24"
+          },
+          "true power|true value 36": {
+            "c": 11.88,
+            "n": "TRUE POWER \u2014 True Value 36"
+          },
+          "budget power|no gimmicks 36": {
+            "c": 11.94,
+            "n": "Budget Power \u2014 No Gimmicks 36"
+          },
+          "cirro energy|smart simple 12": {
+            "c": 11.98,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 12"
+          },
+          "bkv energy|daisy 9": {
+            "c": 11.98,
+            "n": "BKV Energy \u2014 Daisy 9"
+          },
+          "spark energy llc|choose 12": {
+            "c": 11.98,
+            "n": "SPARK ENERGY LLC \u2014 Choose 12"
+          },
+          "texans choice power llc|choose 12": {
+            "c": 11.98,
+            "n": "Texans Choice Power LLC \u2014 Choose 12"
+          },
+          "champion energy services llc|champ saver-6": {
+            "c": 12.04,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-6"
+          },
+          "southern federal power llc|sofed digital saver plus - 12": {
+            "c": 12.04,
+            "n": "SOUTHERN FEDERAL POWER LLC \u2014 SoFed Digital Saver Plus - 12"
+          },
+          "cleansky energy|embrace green 12 - new customer special": {
+            "c": 12.08,
+            "n": "CleanSky Energy \u2014 Embrace Green 12 - New Customer Special"
+          },
+          "champion energy services llc|champ saver-12": {
+            "c": 12.12,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-12"
+          },
+          "cirro energy|smart simple 10": {
+            "c": 12.18,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 10"
+          },
+          "spark energy llc|choose 15": {
+            "c": 12.18,
+            "n": "SPARK ENERGY LLC \u2014 Choose 15"
+          },
+          "rhythm|digital choice 24": {
+            "c": 12.32,
+            "n": "RHYTHM \u2014 Digital Choice 24"
+          },
+          "energy texas|no bull 24": {
+            "c": 12.32,
+            "n": "Energy Texas \u2014 No Bull 24"
+          },
+          "cirro energy|smart simple 24": {
+            "c": 12.38,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 24"
+          },
+          "cleansky energy|embrace green 24 - new customer special": {
+            "c": 12.42,
+            "n": "CleanSky Energy \u2014 Embrace Green 24 - New Customer Special"
+          },
+          "discount power|saver 8": {
+            "c": 12.48,
+            "n": "Discount Power \u2014 Saver 8"
+          },
+          "bkv energy|daisy 12": {
+            "c": 12.48,
+            "n": "BKV Energy \u2014 Daisy 12"
+          },
+          "champion energy services llc|champ saver-24": {
+            "c": 12.62,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-24"
+          },
+          "rhythm|digital choice 36": {
+            "c": 12.62,
+            "n": "RHYTHM \u2014 Digital Choice 36"
+          },
+          "energy texas|no bull 36": {
+            "c": 12.62,
+            "n": "Energy Texas \u2014 No Bull 36"
+          },
+          "cirro energy|smart simple 36": {
+            "c": 12.68,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 36"
+          },
+          "bkv energy|daisy 24": {
+            "c": 12.68,
+            "n": "BKV Energy \u2014 Daisy 24"
+          },
+          "discount power|saver 11": {
+            "c": 12.98,
+            "n": "Discount Power \u2014 Saver 11"
+          },
+          "discount power|saver 12": {
+            "c": 12.98,
+            "n": "Discount Power \u2014 Saver 12"
+          },
+          "discount power|saver 18": {
+            "c": 12.98,
+            "n": "Discount Power \u2014 Saver 18"
+          },
+          "octopus energy|octo simple 18": {
+            "c": 13.02,
+            "n": "Octopus Energy \u2014 Octo Simple 18"
+          },
+          "atlantex power|luminous 9": {
+            "c": 13.18,
+            "n": "Atlantex Power \u2014 Luminous 9"
+          },
+          "ae texas|smart secure 36": {
+            "c": 13.18,
+            "n": "AE TEXAS \u2014 Smart Secure 36"
+          },
+          "discount power|saver 24": {
+            "c": 13.38,
+            "n": "Discount Power \u2014 Saver 24"
+          },
+          "payless power|ptc 6 month - postpaid": {
+            "c": 13.62,
+            "n": "PAYLESS POWER \u2014 PTC 6 Month - Postpaid"
+          },
+          "payless power|ptc 12 month - postpaid": {
+            "c": 13.92,
+            "n": "PAYLESS POWER \u2014 PTC 12 Month - Postpaid"
+          },
+          "express energy|speedy 13": {
+            "c": 13.92,
+            "n": "Express Energy \u2014 Speedy 13"
+          },
+          "just energy|basics ptc - 24": {
+            "c": 14.52,
+            "n": "JUST ENERGY \u2014 Basics PTC - 24"
+          },
+          "just energy|basics ptc - 60": {
+            "c": 14.52,
+            "n": "JUST ENERGY \u2014 Basics PTC - 60"
+          },
+          "amigo energy|basics ptc - 24": {
+            "c": 14.52,
+            "n": "AMIGO ENERGY \u2014 Basics PTC - 24"
+          },
+          "tara energy|basics ptc - 24": {
+            "c": 14.52,
+            "n": "TARA ENERGY \u2014 Basics PTC - 24"
+          },
+          "amigo energy|basics ptc - 36": {
+            "c": 14.52,
+            "n": "AMIGO ENERGY \u2014 Basics PTC - 36"
+          },
+          "tara energy|basics ptc - 36": {
+            "c": 14.52,
+            "n": "TARA ENERGY \u2014 Basics PTC - 36"
+          },
+          "atlantex power|luminous 36": {
+            "c": 14.98,
+            "n": "Atlantex Power \u2014 Luminous 36"
+          }
+        }
+      },
+      "aep-north": {
+        "avg": 12.6,
+        "median": 12.68,
+        "cheapest": 9.74,
+        "honest": 84,
+        "plans": {
+          "companion energy|companion pro + perks 3": {
+            "c": 9.74,
+            "n": "Companion Energy \u2014 Companion Pro + Perks 3"
+          },
+          "frontier utilities|frontier power saver 3": {
+            "c": 9.74,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 3"
+          },
+          "gexa energy|gexa eco choice 3": {
+            "c": 9.74,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 3"
+          },
+          "energy texas|no bull 3": {
+            "c": 9.92,
+            "n": "Energy Texas \u2014 No Bull 3"
+          },
+          "rhythm|digital choice 3": {
+            "c": 9.92,
+            "n": "RHYTHM \u2014 Digital Choice 3"
+          },
+          "payless power|ptc 3 month - postpaid": {
+            "c": 10.28,
+            "n": "PAYLESS POWER \u2014 PTC 3 Month - Postpaid"
+          },
+          "energy texas|no bull 6": {
+            "c": 10.42,
+            "n": "Energy Texas \u2014 No Bull 6"
+          },
+          "rhythm|digital choice 6": {
+            "c": 10.42,
+            "n": "RHYTHM \u2014 Digital Choice 6"
+          },
+          "gexa energy|gexa eco choice 8": {
+            "c": 10.64,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 8"
+          },
+          "companion energy|companion + perks 8": {
+            "c": 10.64,
+            "n": "Companion Energy \u2014 Companion + Perks 8"
+          },
+          "frontier utilities|frontier power saver 8": {
+            "c": 10.64,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 8"
+          },
+          "veteran energy|basic 8": {
+            "c": 10.82,
+            "n": "Veteran Energy \u2014 Basic 8"
+          },
+          "express energy|speedy 8": {
+            "c": 10.82,
+            "n": "Express Energy \u2014 Speedy 8"
+          },
+          "spark energy llc|choose 3": {
+            "c": 10.88,
+            "n": "SPARK ENERGY LLC \u2014 Choose 3"
+          },
+          "ap gas & electric (tx) llc|trueclassic 12": {
+            "c": 11.18,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 TrueClassic 12"
+          },
+          "ap gas & electric (tx) llc|true classic 14": {
+            "c": 11.18,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 True Classic 14"
+          },
+          "rhythm|digital choice 12": {
+            "c": 11.22,
+            "n": "RHYTHM \u2014 Digital Choice 12"
+          },
+          "energy texas|no bull 12": {
+            "c": 11.22,
+            "n": "Energy Texas \u2014 No Bull 12"
+          },
+          "true power|true value 12": {
+            "c": 11.24,
+            "n": "TRUE POWER \u2014 True Value 12"
+          },
+          "veteran energy|basic 12": {
+            "c": 11.28,
+            "n": "Veteran Energy \u2014 Basic 12"
+          },
+          "express energy|speedy 12": {
+            "c": 11.28,
+            "n": "Express Energy \u2014 Speedy 12"
+          },
+          "gexa energy|gexa eco choice 12": {
+            "c": 11.54,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 12"
+          },
+          "companion energy|companion + perks 12": {
+            "c": 11.54,
+            "n": "Companion Energy \u2014 Companion + Perks 12"
+          },
+          "frontier utilities|frontier power saver 12": {
+            "c": 11.54,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 12"
+          },
+          "budget power|no gimmicks 18": {
+            "c": 11.68,
+            "n": "Budget Power \u2014 No Gimmicks 18"
+          },
+          "budget power|no gimmicks 12": {
+            "c": 11.78,
+            "n": "Budget Power \u2014 No Gimmicks 12"
+          },
+          "abundance energy|confident renter 6": {
+            "c": 11.78,
+            "n": "Abundance Energy \u2014 Confident Renter 6"
+          },
+          "true power|true value 24": {
+            "c": 11.78,
+            "n": "TRUE POWER \u2014 True Value 24"
+          },
+          "constellation newenergy inc|simple switch 8": {
+            "c": 11.92,
+            "n": "CONSTELLATION NEWENERGY INC \u2014 Simple Switch 8"
+          },
+          "ap gas & electric (tx) llc|trueclassic 24": {
+            "c": 11.98,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 TrueClassic 24"
+          },
+          "southern federal power llc|sofed digital saver plus - 12": {
+            "c": 12.04,
+            "n": "SOUTHERN FEDERAL POWER LLC \u2014 SoFed Digital Saver Plus - 12"
+          },
+          "bkv energy|daisy 3": {
+            "c": 12.08,
+            "n": "BKV Energy \u2014 Daisy 3"
+          },
+          "cirro energy|smart simple 8": {
+            "c": 12.08,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 8"
+          },
+          "champion energy services llc|champ saver-6": {
+            "c": 12.08,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-6"
+          },
+          "true power|true value 36": {
+            "c": 12.18,
+            "n": "TRUE POWER \u2014 True Value 36"
+          },
+          "cleansky energy|embrace green 6 - new customer special": {
+            "c": 12.24,
+            "n": "CleanSky Energy \u2014 Embrace Green 6 - New Customer Special"
+          },
+          "champion energy services llc|champ saver-12": {
+            "c": 12.38,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-12"
+          },
+          "budget power|no gimmicks 24": {
+            "c": 12.38,
+            "n": "Budget Power \u2014 No Gimmicks 24"
+          },
+          "abundance energy|confident renter 3": {
+            "c": 12.38,
+            "n": "Abundance Energy \u2014 Confident Renter 3"
+          },
+          "bkv energy|daisy 9": {
+            "c": 12.54,
+            "n": "BKV Energy \u2014 Daisy 9"
+          },
+          "cirro energy|smart simple 12": {
+            "c": 12.58,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 12"
+          },
+          "budget power|no gimmicks 36": {
+            "c": 12.58,
+            "n": "Budget Power \u2014 No Gimmicks 36"
+          },
+          "cirro energy|smart simple 10": {
+            "c": 12.78,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 10"
+          },
+          "budget power|no gimmicks green 36": {
+            "c": 12.78,
+            "n": "Budget Power \u2014 No Gimmicks Green 36"
+          },
+          "champion energy services llc|champ saver-24": {
+            "c": 12.78,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-24"
+          },
+          "spark energy llc|choose 6": {
+            "c": 12.78,
+            "n": "SPARK ENERGY LLC \u2014 Choose 6"
+          },
+          "texans choice power llc|choose 6": {
+            "c": 12.78,
+            "n": "Texans Choice Power LLC \u2014 Choose 6"
+          },
+          "cleansky energy|embrace green 12 - new customer special": {
+            "c": 12.98,
+            "n": "CleanSky Energy \u2014 Embrace Green 12 - New Customer Special"
+          },
+          "cirro energy|smart simple 24": {
+            "c": 12.98,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 24"
+          },
+          "discount power|saver 8": {
+            "c": 13.08,
+            "n": "Discount Power \u2014 Saver 8"
+          },
+          "bkv energy|daisy green 12": {
+            "c": 13.08,
+            "n": "BKV Energy \u2014 Daisy Green 12"
+          },
+          "bkv energy|daisy 12": {
+            "c": 13.08,
+            "n": "BKV Energy \u2014 Daisy 12"
+          },
+          "spark energy llc|choose 12": {
+            "c": 13.18,
+            "n": "SPARK ENERGY LLC \u2014 Choose 12"
+          },
+          "texans choice power llc|choose 12": {
+            "c": 13.18,
+            "n": "Texans Choice Power LLC \u2014 Choose 12"
+          },
+          "energy texas|no bull 24": {
+            "c": 13.22,
+            "n": "Energy Texas \u2014 No Bull 24"
+          },
+          "rhythm|digital choice 24": {
+            "c": 13.22,
+            "n": "RHYTHM \u2014 Digital Choice 24"
+          },
+          "cleansky energy|embrace green 24 - new customer special": {
+            "c": 13.38,
+            "n": "CleanSky Energy \u2014 Embrace Green 24 - New Customer Special"
+          },
+          "ae texas|smart secure 9": {
+            "c": 13.38,
+            "n": "AE TEXAS \u2014 Smart Secure 9"
+          },
+          "spark energy llc|choose 15": {
+            "c": 13.38,
+            "n": "SPARK ENERGY LLC \u2014 Choose 15"
+          },
+          "cirro energy|smart simple 36": {
+            "c": 13.48,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 36"
+          },
+          "discount power|saver 11": {
+            "c": 13.58,
+            "n": "Discount Power \u2014 Saver 11"
+          },
+          "discount power|saver 12": {
+            "c": 13.58,
+            "n": "Discount Power \u2014 Saver 12"
+          },
+          "discount power|saver 18": {
+            "c": 13.68,
+            "n": "Discount Power \u2014 Saver 18"
+          },
+          "bkv energy|daisy 24": {
+            "c": 13.68,
+            "n": "BKV Energy \u2014 Daisy 24"
+          },
+          "energy texas|no bull 36": {
+            "c": 13.82,
+            "n": "Energy Texas \u2014 No Bull 36"
+          },
+          "rhythm|digital choice 36": {
+            "c": 13.82,
+            "n": "RHYTHM \u2014 Digital Choice 36"
+          },
+          "payless power|ptc 6 month - postpaid": {
+            "c": 13.88,
+            "n": "PAYLESS POWER \u2014 PTC 6 Month - Postpaid"
+          },
+          "discount power|saver 24": {
+            "c": 13.88,
+            "n": "Discount Power \u2014 Saver 24"
+          },
+          "payless power|ptc 12 month - postpaid": {
+            "c": 14.08,
+            "n": "PAYLESS POWER \u2014 PTC 12 Month - Postpaid"
+          },
+          "octopus energy|octo simple 3": {
+            "c": 14.2,
+            "n": "Octopus Energy \u2014 Octo Simple 3"
+          },
+          "express energy|speedy 13": {
+            "c": 14.38,
+            "n": "Express Energy \u2014 Speedy 13"
+          },
+          "just energy|basics ptc - 24": {
+            "c": 14.48,
+            "n": "JUST ENERGY \u2014 Basics PTC - 24"
+          },
+          "just energy|basics ptc - 60": {
+            "c": 14.48,
+            "n": "JUST ENERGY \u2014 Basics PTC - 60"
+          },
+          "tara energy|basics ptc - 24": {
+            "c": 14.48,
+            "n": "TARA ENERGY \u2014 Basics PTC - 24"
+          },
+          "amigo energy|basics ptc - 24": {
+            "c": 14.48,
+            "n": "AMIGO ENERGY \u2014 Basics PTC - 24"
+          },
+          "tara energy|basics ptc - 36": {
+            "c": 14.48,
+            "n": "TARA ENERGY \u2014 Basics PTC - 36"
+          },
+          "amigo energy|basics ptc - 36": {
+            "c": 14.48,
+            "n": "AMIGO ENERGY \u2014 Basics PTC - 36"
+          },
+          "octopus energy|octo simple 6": {
+            "c": 14.6,
+            "n": "Octopus Energy \u2014 Octo Simple 6"
+          },
+          "octopus energy|octo simple 12": {
+            "c": 14.76,
+            "n": "Octopus Energy \u2014 Octo Simple 12"
+          },
+          "atlantex power|luminous 9": {
+            "c": 15.18,
+            "n": "Atlantex Power \u2014 Luminous 9"
+          },
+          "octopus energy|octo simple 18": {
+            "c": 15.2,
+            "n": "Octopus Energy \u2014 Octo Simple 18"
+          },
+          "octopus energy|octo simple 14": {
+            "c": 15.22,
+            "n": "Octopus Energy \u2014 Octo Simple 14"
+          },
+          "ae texas|smart secure 36": {
+            "c": 15.28,
+            "n": "AE TEXAS \u2014 Smart Secure 36"
+          },
+          "atlantex power|luminous 36": {
+            "c": 17.08,
+            "n": "Atlantex Power \u2014 Luminous 36"
+          }
+        }
+      },
+      "tnmp": {
+        "avg": 14.72,
+        "median": 14.78,
+        "cheapest": 11.58,
+        "honest": 85,
+        "plans": {
+          "express energy|speedy 12": {
+            "c": 11.58,
+            "n": "Express Energy \u2014 Speedy 12"
+          },
+          "veteran energy|basic 12": {
+            "c": 11.58,
+            "n": "Veteran Energy \u2014 Basic 12"
+          },
+          "gexa energy|gexa eco choice 3": {
+            "c": 12.2,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 3"
+          },
+          "companion energy|companion pro + perks 3": {
+            "c": 12.2,
+            "n": "Companion Energy \u2014 Companion Pro + Perks 3"
+          },
+          "frontier utilities|frontier power saver 3": {
+            "c": 12.2,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 3"
+          },
+          "rhythm|digital choice 3": {
+            "c": 12.32,
+            "n": "RHYTHM \u2014 Digital Choice 3"
+          },
+          "energy texas|no bull 3": {
+            "c": 12.32,
+            "n": "Energy Texas \u2014 No Bull 3"
+          },
+          "payless power|ptc 3 month - postpaid": {
+            "c": 12.6,
+            "n": "PAYLESS POWER \u2014 PTC 3 Month - Postpaid"
+          },
+          "rhythm|digital choice 6": {
+            "c": 12.92,
+            "n": "RHYTHM \u2014 Digital Choice 6"
+          },
+          "energy texas|no bull 6": {
+            "c": 12.92,
+            "n": "Energy Texas \u2014 No Bull 6"
+          },
+          "budget power|no gimmicks 6": {
+            "c": 13.0,
+            "n": "Budget Power \u2014 No Gimmicks 6"
+          },
+          "gexa energy|gexa eco choice 8": {
+            "c": 13.14,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 8"
+          },
+          "frontier utilities|frontier power saver 8": {
+            "c": 13.14,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 8"
+          },
+          "companion energy|companion + perks 8": {
+            "c": 13.14,
+            "n": "Companion Energy \u2014 Companion + Perks 8"
+          },
+          "express energy|speedy 8": {
+            "c": 13.3,
+            "n": "Express Energy \u2014 Speedy 8"
+          },
+          "veteran energy|basic 8": {
+            "c": 13.3,
+            "n": "Veteran Energy \u2014 Basic 8"
+          },
+          "abundance energy|confident renter 6": {
+            "c": 13.38,
+            "n": "Abundance Energy \u2014 Confident Renter 6"
+          },
+          "spark energy llc|choose 3": {
+            "c": 13.5,
+            "n": "SPARK ENERGY LLC \u2014 Choose 3"
+          },
+          "ae texas|smart secure 9": {
+            "c": 13.6,
+            "n": "AE TEXAS \u2014 Smart Secure 9"
+          },
+          "energy texas|no bull 12": {
+            "c": 13.62,
+            "n": "Energy Texas \u2014 No Bull 12"
+          },
+          "rhythm|digital choice 12": {
+            "c": 13.62,
+            "n": "RHYTHM \u2014 Digital Choice 12"
+          },
+          "abundance energy|confident renter 3": {
+            "c": 13.64,
+            "n": "Abundance Energy \u2014 Confident Renter 3"
+          },
+          "true power|true value 12": {
+            "c": 13.7,
+            "n": "TRUE POWER \u2014 True Value 12"
+          },
+          "budget power|no gimmicks 12": {
+            "c": 13.8,
+            "n": "Budget Power \u2014 No Gimmicks 12"
+          },
+          "budget power|no gimmicks 18": {
+            "c": 13.8,
+            "n": "Budget Power \u2014 No Gimmicks 18"
+          },
+          "cleansky energy|embrace green 6 - new customer special": {
+            "c": 13.84,
+            "n": "CleanSky Energy \u2014 Embrace Green 6 - New Customer Special"
+          },
+          "ap gas & electric (tx) llc|true classic 14": {
+            "c": 13.9,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 True Classic 14"
+          },
+          "gexa energy|gexa eco choice 12": {
+            "c": 13.94,
+            "n": "GEXA ENERGY \u2014 Gexa Eco Choice 12"
+          },
+          "companion energy|companion + perks 12": {
+            "c": 13.94,
+            "n": "Companion Energy \u2014 Companion + Perks 12"
+          },
+          "frontier utilities|frontier power saver 12": {
+            "c": 13.94,
+            "n": "FRONTIER UTILITIES \u2014 Frontier Power Saver 12"
+          },
+          "constellation newenergy inc|simple switch 8": {
+            "c": 14.0,
+            "n": "CONSTELLATION NEWENERGY INC \u2014 Simple Switch 8"
+          },
+          "ap gas & electric (tx) llc|trueclassic 12": {
+            "c": 14.0,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 TrueClassic 12"
+          },
+          "bkv energy|daisy 3": {
+            "c": 14.08,
+            "n": "BKV Energy \u2014 Daisy 3"
+          },
+          "cirro energy|smart simple 8": {
+            "c": 14.1,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 8"
+          },
+          "budget power|no gimmicks 24": {
+            "c": 14.3,
+            "n": "Budget Power \u2014 No Gimmicks 24"
+          },
+          "true power|true value 24": {
+            "c": 14.34,
+            "n": "TRUE POWER \u2014 True Value 24"
+          },
+          "southern federal power llc|sofed digital saver plus - 12": {
+            "c": 14.44,
+            "n": "SOUTHERN FEDERAL POWER LLC \u2014 SoFed Digital Saver Plus - 12"
+          },
+          "budget power|no gimmicks 36": {
+            "c": 14.5,
+            "n": "Budget Power \u2014 No Gimmicks 36"
+          },
+          "true power|true value 36": {
+            "c": 14.54,
+            "n": "TRUE POWER \u2014 True Value 36"
+          },
+          "ap gas & electric (tx) llc|trueclassic 24": {
+            "c": 14.6,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 TrueClassic 24"
+          },
+          "bkv energy|daisy 9": {
+            "c": 14.6,
+            "n": "BKV Energy \u2014 Daisy 9"
+          },
+          "cirro energy|smart simple 12": {
+            "c": 14.7,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 12"
+          },
+          "champion energy services llc|champ saver-6": {
+            "c": 14.78,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-6"
+          },
+          "cirro energy|smart simple 10": {
+            "c": 14.8,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 10"
+          },
+          "cleansky energy|embrace green 12 - new customer special": {
+            "c": 14.84,
+            "n": "CleanSky Energy \u2014 Embrace Green 12 - New Customer Special"
+          },
+          "rhythm|digital choice 24": {
+            "c": 14.92,
+            "n": "RHYTHM \u2014 Digital Choice 24"
+          },
+          "energy texas|no bull 24": {
+            "c": 14.92,
+            "n": "Energy Texas \u2014 No Bull 24"
+          },
+          "discount power|saver 8": {
+            "c": 15.1,
+            "n": "Discount Power \u2014 Saver 8"
+          },
+          "cleansky energy|embrace green 24 - new customer special": {
+            "c": 15.1,
+            "n": "CleanSky Energy \u2014 Embrace Green 24 - New Customer Special"
+          },
+          "bkv energy|daisy 12": {
+            "c": 15.1,
+            "n": "BKV Energy \u2014 Daisy 12"
+          },
+          "cirro energy|smart simple 24": {
+            "c": 15.1,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 24"
+          },
+          "bkv energy|daisy green 12": {
+            "c": 15.14,
+            "n": "BKV Energy \u2014 Daisy Green 12"
+          },
+          "champion energy services llc|champ saver-12": {
+            "c": 15.18,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-12"
+          },
+          "trieagle energy lp|simple savings 12": {
+            "c": 15.18,
+            "n": "TRIEAGLE ENERGY LP \u2014 Simple Savings 12"
+          },
+          "rhythm|digital choice 36": {
+            "c": 15.22,
+            "n": "RHYTHM \u2014 Digital Choice 36"
+          },
+          "energy texas|no bull 36": {
+            "c": 15.22,
+            "n": "Energy Texas \u2014 No Bull 36"
+          },
+          "bkv energy|daisy 24": {
+            "c": 15.24,
+            "n": "BKV Energy \u2014 Daisy 24"
+          },
+          "atlantex power|luminous 9": {
+            "c": 15.4,
+            "n": "Atlantex Power \u2014 Luminous 9"
+          },
+          "cirro energy|smart simple 36": {
+            "c": 15.4,
+            "n": "CIRRO ENERGY \u2014 Smart Simple 36"
+          },
+          "ae texas|smart secure 36": {
+            "c": 15.4,
+            "n": "AE TEXAS \u2014 Smart Secure 36"
+          },
+          "spark energy llc|choose 6": {
+            "c": 15.4,
+            "n": "SPARK ENERGY LLC \u2014 Choose 6"
+          },
+          "texans choice power llc|choose 6": {
+            "c": 15.4,
+            "n": "Texans Choice Power LLC \u2014 Choose 6"
+          },
+          "champion energy services llc|champ saver-24": {
+            "c": 15.58,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-24"
+          },
+          "discount power|saver 11": {
+            "c": 15.7,
+            "n": "Discount Power \u2014 Saver 11"
+          },
+          "discount power|saver 12": {
+            "c": 15.7,
+            "n": "Discount Power \u2014 Saver 12"
+          },
+          "discount power|saver 18": {
+            "c": 15.7,
+            "n": "Discount Power \u2014 Saver 18"
+          },
+          "spark energy llc|choose 12": {
+            "c": 15.8,
+            "n": "SPARK ENERGY LLC \u2014 Choose 12"
+          },
+          "texans choice power llc|choose 12": {
+            "c": 15.8,
+            "n": "Texans Choice Power LLC \u2014 Choose 12"
+          },
+          "payless power|ptc 6 month - postpaid": {
+            "c": 16.0,
+            "n": "PAYLESS POWER \u2014 PTC 6 Month - Postpaid"
+          },
+          "spark energy llc|choose 15": {
+            "c": 16.0,
+            "n": "SPARK ENERGY LLC \u2014 Choose 15"
+          },
+          "discount power|saver 24": {
+            "c": 16.1,
+            "n": "Discount Power \u2014 Saver 24"
+          },
+          "payless power|ptc 12 month - postpaid": {
+            "c": 16.3,
+            "n": "PAYLESS POWER \u2014 PTC 12 Month - Postpaid"
+          },
+          "express energy|speedy 13": {
+            "c": 16.5,
+            "n": "Express Energy \u2014 Speedy 13"
+          },
+          "octopus energy|octo simple 3": {
+            "c": 16.84,
+            "n": "Octopus Energy \u2014 Octo Simple 3"
+          },
+          "amigo energy|basics ptc - 24": {
+            "c": 16.9,
+            "n": "AMIGO ENERGY \u2014 Basics PTC - 24"
+          },
+          "tara energy|basics ptc - 24": {
+            "c": 16.9,
+            "n": "TARA ENERGY \u2014 Basics PTC - 24"
+          },
+          "amigo energy|basics ptc - 36": {
+            "c": 16.9,
+            "n": "AMIGO ENERGY \u2014 Basics PTC - 36"
+          },
+          "tara energy|basics ptc - 36": {
+            "c": 16.9,
+            "n": "TARA ENERGY \u2014 Basics PTC - 36"
+          },
+          "just energy|basics ptc - 24": {
+            "c": 16.9,
+            "n": "JUST ENERGY \u2014 Basics PTC - 24"
+          },
+          "just energy|basics ptc - 60": {
+            "c": 16.9,
+            "n": "JUST ENERGY \u2014 Basics PTC - 60"
+          },
+          "atlantex power|luminous 36": {
+            "c": 17.2,
+            "n": "Atlantex Power \u2014 Luminous 36"
+          },
+          "octopus energy|octo simple 6": {
+            "c": 17.32,
+            "n": "Octopus Energy \u2014 Octo Simple 6"
+          },
+          "octopus energy|octo simple 12": {
+            "c": 17.52,
+            "n": "Octopus Energy \u2014 Octo Simple 12"
+          },
+          "octopus energy|octo simple 14": {
+            "c": 18.02,
+            "n": "Octopus Energy \u2014 Octo Simple 14"
+          },
+          "octopus energy|octo simple 18": {
+            "c": 18.32,
+            "n": "Octopus Energy \u2014 Octo Simple 18"
+          }
+        }
+      },
+      "lubbock": {
+        "avg": 13.81,
+        "median": 13.6,
+        "cheapest": 11.7,
+        "honest": 38,
+        "plans": {
+          "ap gas & electric (tx) llc|trueclassic 12": {
+            "c": 11.7,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 TrueClassic 12"
+          },
+          "ap gas & electric (tx) llc|true classic 14": {
+            "c": 11.7,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 True Classic 14"
+          },
+          "true power|true value 12": {
+            "c": 11.9,
+            "n": "TRUE POWER \u2014 True Value 12"
+          },
+          "abundance energy|confident renter 6": {
+            "c": 12.0,
+            "n": "Abundance Energy \u2014 Confident Renter 6"
+          },
+          "true power|true value 24": {
+            "c": 12.4,
+            "n": "TRUE POWER \u2014 True Value 24"
+          },
+          "ap gas & electric (tx) llc|trueclassic 24": {
+            "c": 12.5,
+            "n": "AP GAS & ELECTRIC (TX) LLC \u2014 TrueClassic 24"
+          },
+          "bkv energy|daisy 3": {
+            "c": 12.6,
+            "n": "BKV Energy \u2014 Daisy 3"
+          },
+          "southern federal power llc|sofed digital saver plus - 12": {
+            "c": 12.6,
+            "n": "SOUTHERN FEDERAL POWER LLC \u2014 SoFed Digital Saver Plus - 12"
+          },
+          "abundance energy|confident renter 3": {
+            "c": 12.6,
+            "n": "Abundance Energy \u2014 Confident Renter 3"
+          },
+          "champion energy services llc|champ saver-6": {
+            "c": 12.7,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-6"
+          },
+          "cleansky energy|embrace green 6 - new customer special": {
+            "c": 12.8,
+            "n": "CleanSky Energy \u2014 Embrace Green 6 - New Customer Special"
+          },
+          "champion energy services llc|champ saver-12": {
+            "c": 12.9,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-12"
+          },
+          "champion energy services llc|champ saver-24": {
+            "c": 12.9,
+            "n": "CHAMPION ENERGY SERVICES LLC \u2014 Champ Saver-24"
+          },
+          "true power|true value 36": {
+            "c": 12.9,
+            "n": "TRUE POWER \u2014 True Value 36"
+          },
+          "bkv energy|daisy 9": {
+            "c": 13.1,
+            "n": "BKV Energy \u2014 Daisy 9"
+          },
+          "spark energy llc|choose 6": {
+            "c": 13.2,
+            "n": "SPARK ENERGY LLC \u2014 Choose 6"
+          },
+          "texans choice power llc|choose 6": {
+            "c": 13.2,
+            "n": "Texans Choice Power LLC \u2014 Choose 6"
+          },
+          "cleansky energy|embrace green 12 - new customer special": {
+            "c": 13.6,
+            "n": "CleanSky Energy \u2014 Embrace Green 12 - New Customer Special"
+          },
+          "spark energy llc|choose 12": {
+            "c": 13.6,
+            "n": "SPARK ENERGY LLC \u2014 Choose 12"
+          },
+          "texans choice power llc|choose 12": {
+            "c": 13.6,
+            "n": "Texans Choice Power LLC \u2014 Choose 12"
+          },
+          "bkv energy|daisy 12": {
+            "c": 13.7,
+            "n": "BKV Energy \u2014 Daisy 12"
+          },
+          "ae texas|smart secure 9": {
+            "c": 13.8,
+            "n": "AE TEXAS \u2014 Smart Secure 9"
+          },
+          "spark energy llc|choose 15": {
+            "c": 13.8,
+            "n": "SPARK ENERGY LLC \u2014 Choose 15"
+          },
+          "cleansky energy|embrace green 24 - new customer special": {
+            "c": 14.0,
+            "n": "CleanSky Energy \u2014 Embrace Green 24 - New Customer Special"
+          },
+          "octopus energy|octo simple 3": {
+            "c": 14.72,
+            "n": "Octopus Energy \u2014 Octo Simple 3"
+          },
+          "just energy|basics ptc - 24": {
+            "c": 14.9,
+            "n": "JUST ENERGY \u2014 Basics PTC - 24"
+          },
+          "just energy|basics ptc - 60": {
+            "c": 14.9,
+            "n": "JUST ENERGY \u2014 Basics PTC - 60"
+          },
+          "amigo energy|basics ptc - 24": {
+            "c": 14.9,
+            "n": "AMIGO ENERGY \u2014 Basics PTC - 24"
+          },
+          "tara energy|basics ptc - 24": {
+            "c": 14.9,
+            "n": "TARA ENERGY \u2014 Basics PTC - 24"
+          },
+          "amigo energy|basics ptc - 36": {
+            "c": 14.9,
+            "n": "AMIGO ENERGY \u2014 Basics PTC - 36"
+          },
+          "tara energy|basics ptc - 36": {
+            "c": 14.9,
+            "n": "TARA ENERGY \u2014 Basics PTC - 36"
+          },
+          "octopus energy|octo simple 6": {
+            "c": 15.12,
+            "n": "Octopus Energy \u2014 Octo Simple 6"
+          },
+          "octopus energy|octo simple 12": {
+            "c": 15.28,
+            "n": "Octopus Energy \u2014 Octo Simple 12"
+          },
+          "atlantex power|luminous 9": {
+            "c": 15.6,
+            "n": "Atlantex Power \u2014 Luminous 9"
+          },
+          "ae texas|smart secure 36": {
+            "c": 15.7,
+            "n": "AE TEXAS \u2014 Smart Secure 36"
+          },
+          "octopus energy|octo simple 18": {
+            "c": 15.72,
+            "n": "Octopus Energy \u2014 Octo Simple 18"
+          },
+          "octopus energy|octo simple 14": {
+            "c": 15.78,
+            "n": "Octopus Energy \u2014 Octo Simple 14"
           },
           "atlantex power|luminous 36": {
             "c": 17.5,
