@@ -2,14 +2,14 @@
   "tdu": "LUBBOCK POWER & LIGHT",
   "slug": "lubbock",
   "language": "Spanish",
-  "generated_at": "2026-11-01T15:46:01Z",
+  "generated_at": "2026-12-02T06:36:07Z",
   "disclaimer": "Free, no-affiliate. Always verify the plan's EFL before enrolling.",
   "counts": {
-    "total": 78,
+    "total": 102,
     "dropped_invalid": 0,
-    "honest": 41,
-    "rejected": 37,
-    "verified": 26
+    "honest": 40,
+    "rejected": 62,
+    "verified": 23
   },
   "honest_plans": {
     "ptc-24626": {
@@ -56,26 +56,48 @@
         "max_residual": 0.0
       }
     },
+    "ptc-27033": {
+      "plan_id": "ptc-27033",
+      "rep": "GEXA ENERGY",
+      "product": "Gexa Eco Choice 3",
+      "rate_type": "Fixed",
+      "term_months": 3.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 150.0,
+      "renewable": 100.0,
+      "rating": 4.0,
+      "efl_url": "https://eflviewer.gexaenergy.com/eflviewer.aspx?lang=SP&prodcode=GXAECOCHI3&tdspcode=LPL",
+      "enroll_url": "https://www.gexaenergy.com/P2CSP/",
+      "efl_verified": false,
+      "efl_status": "unparseable",
+      "cost": {
+        "base_charge": 2.0,
+        "rate_per_kwh": 0.108,
+        "is_linear": true,
+        "max_residual": 0.0
+      }
+    },
     "ptc-35657": {
       "plan_id": "ptc-35657",
       "rep": "AE TEXAS",
-      "product": "Smart Secure 9",
+      "product": "Smart Secure 6",
       "rate_type": "Fixed",
-      "term_months": 10.0,
+      "term_months": 6.0,
       "cancel_fee": 20.0,
       "cancel_fee_per_month": true,
-      "cancel_fee_effective": 200.0,
+      "cancel_fee_effective": 120.0,
       "renewable": 23.0,
       "rating": 2.0,
-      "efl_url": "https://enroll.aetexasco.com/EmailHTML/efl_SPA.aspx?RateID=11151&BrandID=1&PromoCodeID=114",
+      "efl_url": "https://enroll.aetexasco.com/EmailHTML/efl_SPA.aspx?RateID=3723&BrandID=1&PromoCodeID=114",
       "enroll_url": "https://enroll.aetexasco.com/Enrollment/Default.aspx?&promoCode=AETXPTC1",
       "efl_verified": true,
       "efl_status": "verified",
       "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.138,
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.13171,
         "is_linear": true,
-        "max_residual": 0.0
+        "max_residual": 0.214
       }
     },
     "ptc-35421": {
@@ -94,10 +116,10 @@
       "efl_verified": true,
       "efl_status": "verified",
       "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.131,
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.13271,
         "is_linear": true,
-        "max_residual": 0.0
+        "max_residual": 0.214
       }
     },
     "ptc-34642": {
@@ -116,10 +138,10 @@
       "efl_verified": true,
       "efl_status": "verified",
       "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.157,
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.15171,
         "is_linear": true,
-        "max_residual": 0.0
+        "max_residual": 0.214
       }
     },
     "ptc-33612": {
@@ -160,32 +182,10 @@
       "efl_verified": true,
       "efl_status": "verified",
       "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.117,
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.11771,
         "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-33095": {
-      "plan_id": "ptc-33095",
-      "rep": "BKV Energy",
-      "product": "Daisy 3",
-      "rate_type": "Fixed",
-      "term_months": 0.0,
-      "cancel_fee": 20.0,
-      "cancel_fee_per_month": true,
-      "cancel_fee_effective": 240.0,
-      "renewable": 29.0,
-      "rating": 5.0,
-      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00002431&term=3",
-      "enroll_url": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.126,
-        "is_linear": true,
-        "max_residual": 0.0
+        "max_residual": 0.214
       }
     },
     "ptc-31985": {
@@ -226,10 +226,10 @@
       "efl_verified": true,
       "efl_status": "verified",
       "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.138,
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.13371,
         "is_linear": true,
-        "max_residual": 0.0
+        "max_residual": 0.214
       }
     },
     "ptc-32003": {
@@ -248,10 +248,10 @@
       "efl_verified": true,
       "efl_status": "verified",
       "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.144,
+        "base_charge": 3.0,
+        "rate_per_kwh": 0.13857,
         "is_linear": true,
-        "max_residual": 0.0
+        "max_residual": 0.429
       }
     },
     "ptc-32004": {
@@ -270,30 +270,52 @@
       "efl_verified": true,
       "efl_status": "verified",
       "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.137,
+        "base_charge": 2.0,
+        "rate_per_kwh": 0.134,
         "is_linear": true,
         "max_residual": 0.0
       }
     },
-    "ptc-32009": {
-      "plan_id": "ptc-32009",
-      "rep": "CHAMPION ENERGY SERVICES LLC",
-      "product": "Champ Saver-24",
+    "ptc-32890": {
+      "plan_id": "ptc-32890",
+      "rep": "BKV Energy",
+      "product": "Daisy 6",
       "rate_type": "Fixed",
-      "term_months": 24.0,
-      "cancel_fee": 250.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 250.0,
-      "renewable": 25.0,
+      "term_months": 6.0,
+      "cancel_fee": 20.0,
+      "cancel_fee_per_month": true,
+      "cancel_fee_effective": 120.0,
+      "renewable": 29.0,
       "rating": 5.0,
-      "efl_url": "https://docs.championenergyservices.com/ExternalDocs?planname=PN6179&state=TX&language=ES",
-      "enroll_url": "https://www.championenergyservices.com/Residential/Sign-Up?promo=powertochoose",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001964&term=6&ver=spanish",
+      "enroll_url": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
       "efl_verified": true,
       "efl_status": "verified",
       "cost": {
-        "base_charge": 0.0,
-        "rate_per_kwh": 0.129,
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.12071,
+        "is_linear": true,
+        "max_residual": 0.214
+      }
+    },
+    "ptc-32903": {
+      "plan_id": "ptc-32903",
+      "rep": "GEXA ENERGY",
+      "product": "Gexa Eco Choice 12",
+      "rate_type": "Fixed",
+      "term_months": 12.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 150.0,
+      "renewable": 100.0,
+      "rating": 4.0,
+      "efl_url": "https://eflviewer.gexaenergy.com/eflviewer.aspx?lang=SP&prodcode=GXAECOCHI12&tdspcode=LPL",
+      "enroll_url": "https://www.gexaenergy.com/P2CSP/",
+      "efl_verified": false,
+      "efl_status": "unparseable",
+      "cost": {
+        "base_charge": 2.0,
+        "rate_per_kwh": 0.119,
         "is_linear": true,
         "max_residual": 0.0
       }
@@ -314,10 +336,10 @@
       "efl_verified": false,
       "efl_status": "unparseable",
       "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.117,
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.11571,
         "is_linear": true,
-        "max_residual": 0.0
+        "max_residual": 0.214
       }
     },
     "ptc-32932": {
@@ -336,32 +358,10 @@
       "efl_verified": true,
       "efl_status": "verified",
       "cost": {
-        "base_charge": 0.0,
-        "rate_per_kwh": 0.125,
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.12271,
         "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-32937": {
-      "plan_id": "ptc-32937",
-      "rep": "CHAMPION ENERGY SERVICES LLC",
-      "product": "Champ Saver-12",
-      "rate_type": "Fixed",
-      "term_months": 12.0,
-      "cancel_fee": 150.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 150.0,
-      "renewable": 25.0,
-      "rating": 5.0,
-      "efl_url": "https://docs.championenergyservices.com/ExternalDocs?planname=PN6174&state=TX&language=ES",
-      "enroll_url": "https://www.championenergyservices.com/Residential/Sign-Up?promo=powertochoose",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": 0.0,
-        "rate_per_kwh": 0.129,
-        "is_linear": true,
-        "max_residual": 0.0
+        "max_residual": 0.214
       }
     },
     "ptc-32950": {
@@ -380,32 +380,10 @@
       "efl_verified": false,
       "efl_status": "unparseable",
       "cost": {
-        "base_charge": -4.5,
-        "rate_per_kwh": 0.15729,
+        "base_charge": -3.0,
+        "rate_per_kwh": 0.15543,
         "is_linear": true,
-        "max_residual": 0.214
-      }
-    },
-    "ptc-31960": {
-      "plan_id": "ptc-31960",
-      "rep": "JUST ENERGY",
-      "product": "Basics PTC - 60",
-      "rate_type": "Fixed",
-      "term_months": 60.0,
-      "cancel_fee": 175.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 175.0,
-      "renewable": 22.0,
-      "rating": 2.0,
-      "efl_url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=ffiZbWf+Qi8=&RCID=gNASPlhlupI=&L=jfm4E/YMcQk=",
-      "enroll_url": "https://justenergy.com/affiliatepartner/ptc/?utm_source=powertochoose&utm_medium=referral&utm_campaign=LT",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.149,
-        "is_linear": true,
-        "max_residual": 0.0
+        "max_residual": 0.429
       }
     },
     "ptc-31973": {
@@ -430,382 +408,30 @@
         "max_residual": 0.0
       }
     },
-    "ptc-36243": {
-      "plan_id": "ptc-36243",
-      "rep": "SOUTHERN FEDERAL POWER LLC",
-      "product": "SoFed Ahorro Digital Plus - 12",
+    "ptc-31960": {
+      "plan_id": "ptc-31960",
+      "rep": "JUST ENERGY",
+      "product": "Basics PTC - 60",
       "rate_type": "Fixed",
-      "term_months": 12.0,
-      "cancel_fee": 99.0,
+      "term_months": 60.0,
+      "cancel_fee": 175.0,
       "cancel_fee_per_month": false,
-      "cancel_fee_effective": 99.0,
-      "renewable": 6.0,
-      "rating": 4.0,
-      "efl_url": "https://bit.ly/4qRxSAm",
-      "enroll_url": "https://southernfederal.com",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.126,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-36375": {
-      "plan_id": "ptc-36375",
-      "rep": "CleanSky Energy",
-      "product": "Embrace Green 24",
-      "rate_type": "Fixed",
-      "term_months": 24.0,
-      "cancel_fee": 150.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 150.0,
-      "renewable": 100.0,
-      "rating": 4.0,
-      "efl_url": "https://enroll.cleanskyenergy.com//Home/EFL?productCode=RN00012097&promo=&term=24&ver=Spanish",
-      "enroll_url": "https://enroll.cleanskyenergy.com//Home/index?ProductCode=RN00012097&Promo=PTCHOOSETX&Term=24",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.14,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-36376": {
-      "plan_id": "ptc-36376",
-      "rep": "CleanSky Energy",
-      "product": "Embrace Green 12",
-      "rate_type": "Fixed",
-      "term_months": 12.0,
-      "cancel_fee": 75.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 75.0,
-      "renewable": 100.0,
-      "rating": 4.0,
-      "efl_url": "https://enroll.cleanskyenergy.com//Home/EFL?productCode=RN00012085&promo=&term=12&ver=Spanish",
-      "enroll_url": "https://enroll.cleanskyenergy.com//Home/index?ProductCode=RN00012085&Promo=PTCHOOSETX&Term=12",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.136,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-36197": {
-      "plan_id": "ptc-36197",
-      "rep": "Atlantex Power",
-      "product": "Luminous 36",
-      "rate_type": "Fixed",
-      "term_months": 36.0,
-      "cancel_fee": 20.0,
-      "cancel_fee_per_month": true,
-      "cancel_fee_effective": 720.0,
-      "renewable": 35.0,
+      "cancel_fee_effective": 175.0,
+      "renewable": 22.0,
       "rating": 2.0,
-      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl_SPA.aspx?RateID=3346&BrandID=3&PromoCodeID=115",
-      "enroll_url": "https://enroll.atlantexpower.com/Enrollment/Default.aspx?promoCode=ATLPTC1",
+      "efl_url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=ffiZbWf+Qi8=&RCID=gNASPlhlupI=&L=jfm4E/YMcQk=",
+      "enroll_url": "https://justenergy.com/affiliatepartner/ptc/?utm_source=powertochoose&utm_medium=referral&utm_campaign=LT",
       "efl_verified": true,
       "efl_status": "verified",
       "cost": {
         "base_charge": -0.0,
-        "rate_per_kwh": 0.175,
+        "rate_per_kwh": 0.149,
         "is_linear": true,
         "max_residual": 0.0
       }
     },
-    "ptc-36191": {
-      "plan_id": "ptc-36191",
-      "rep": "Atlantex Power",
-      "product": "Luminous 9",
-      "rate_type": "Fixed",
-      "term_months": 10.0,
-      "cancel_fee": 20.0,
-      "cancel_fee_per_month": true,
-      "cancel_fee_effective": 200.0,
-      "renewable": 23.0,
-      "rating": 2.0,
-      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl_SPA.aspx?RateID=11112&BrandID=3&PromoCodeID=115",
-      "enroll_url": "https://enroll.atlantexpower.com/Enrollment/Default.aspx?promoCode=ATLPTC1",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.156,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-36072": {
-      "plan_id": "ptc-36072",
-      "rep": "Texans Choice Power LLC",
-      "product": "Choose 12",
-      "rate_type": "Fixed",
-      "term_months": 12.0,
-      "cancel_fee": 100.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 100.0,
-      "renewable": 37.0,
-      "rating": null,
-      "efl_url": "https://signup.texanschoicepower.com/getdocument/?getproductpdf=1&productid=153966&type=EFL&title=153966_EFL&language=spanish",
-      "enroll_url": "https://signup.texanschoicepower.com/",
-      "efl_verified": false,
-      "efl_status": "unparseable",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.136,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-36074": {
-      "plan_id": "ptc-36074",
-      "rep": "Texans Choice Power LLC",
-      "product": "Choose 6",
-      "rate_type": "Fixed",
-      "term_months": 6.0,
-      "cancel_fee": 100.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 100.0,
-      "renewable": 37.0,
-      "rating": null,
-      "efl_url": "https://signup.texanschoicepower.com/getdocument/?getproductpdf=1&productid=153967&type=EFL&title=153967_EFL&language=spanish",
-      "enroll_url": "https://signup.texanschoicepower.com/",
-      "efl_verified": false,
-      "efl_status": "unparseable",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.132,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-36076": {
-      "plan_id": "ptc-36076",
-      "rep": "SPARK ENERGY LLC",
-      "product": "Choose 12",
-      "rate_type": "Fixed",
-      "term_months": 12.0,
-      "cancel_fee": 100.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 100.0,
-      "renewable": 37.0,
-      "rating": 5.0,
-      "efl_url": "https://www.sparkenergy.com/products-and-services/?getproductpdf=1&PromotionCode=PTC&ProductID=153953&type=EFL&title=Electricity+Facts+Label&language=spanish",
-      "enroll_url": "https://www.sparkenergy.com/products-and-services/?PromotionCode=PTC",
-      "efl_verified": false,
-      "efl_status": "unparseable",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.136,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-36078": {
-      "plan_id": "ptc-36078",
-      "rep": "SPARK ENERGY LLC",
-      "product": "Choose 15",
-      "rate_type": "Fixed",
-      "term_months": 15.0,
-      "cancel_fee": 100.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 100.0,
-      "renewable": 37.0,
-      "rating": 5.0,
-      "efl_url": "https://www.sparkenergy.com/products-and-services/?getproductpdf=1&PromotionCode=PTC&ProductID=153954&type=EFL&title=Electricity+Facts+Label&language=spanish",
-      "enroll_url": "https://www.sparkenergy.com/products-and-services/?PromotionCode=PTC",
-      "efl_verified": false,
-      "efl_status": "unparseable",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.138,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-36080": {
-      "plan_id": "ptc-36080",
-      "rep": "SPARK ENERGY LLC",
-      "product": "Choose 6",
-      "rate_type": "Fixed",
-      "term_months": 6.0,
-      "cancel_fee": 100.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 100.0,
-      "renewable": 37.0,
-      "rating": 5.0,
-      "efl_url": "https://www.sparkenergy.com/products-and-services/?getproductpdf=1&PromotionCode=PTC&ProductID=153955&type=EFL&title=Electricity+Facts+Label&language=spanish",
-      "enroll_url": "https://www.sparkenergy.com/products-and-services/?PromotionCode=PTC",
-      "efl_verified": false,
-      "efl_status": "unparseable",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.132,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-35868": {
-      "plan_id": "ptc-35868",
-      "rep": "Octopus Energy",
-      "product": "Octo Simple 6",
-      "rate_type": "Fixed",
-      "term_months": 6.0,
-      "cancel_fee": 150.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 150.0,
-      "renewable": 100.0,
-      "rating": 2.0,
-      "efl_url": "https://octopusenergy.com/es/efl?productId=OCTO-SIMPLE-6&serviceProvider=LPL&loadZone=LZ_WEST",
-      "enroll_url": "https://octopusenergy.com/es/affiliate/ptc",
-      "efl_verified": false,
-      "efl_status": "unparseable",
-      "cost": {
-        "base_charge": -5.5,
-        "rate_per_kwh": 0.15671,
-        "is_linear": true,
-        "max_residual": 0.214
-      }
-    },
-    "ptc-35734": {
-      "plan_id": "ptc-35734",
-      "rep": "Octopus Energy",
-      "product": "Octo Simple 14",
-      "rate_type": "Fixed",
-      "term_months": 14.0,
-      "cancel_fee": 200.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 200.0,
-      "renewable": 100.0,
-      "rating": 2.0,
-      "efl_url": "https://octopusenergy.com/es/efl?productId=OCTO-SIMPLE-14&serviceProvider=LPL&loadZone=LZ_WEST",
-      "enroll_url": "https://octopusenergy.com/es/affiliate/ptc",
-      "efl_verified": false,
-      "efl_status": "unparseable",
-      "cost": {
-        "base_charge": -4.5,
-        "rate_per_kwh": 0.16229,
-        "is_linear": true,
-        "max_residual": 0.214
-      }
-    },
-    "ptc-35742": {
-      "plan_id": "ptc-35742",
-      "rep": "Octopus Energy",
-      "product": "Octo Simple 18",
-      "rate_type": "Fixed",
-      "term_months": 18.0,
-      "cancel_fee": 200.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 200.0,
-      "renewable": 100.0,
-      "rating": 2.0,
-      "efl_url": "https://octopusenergy.com/es/efl?productId=OCTO-SIMPLE-18&serviceProvider=LPL&loadZone=LZ_WEST",
-      "enroll_url": "https://octopusenergy.com/es/affiliate/ptc",
-      "efl_verified": false,
-      "efl_status": "unparseable",
-      "cost": {
-        "base_charge": -5.5,
-        "rate_per_kwh": 0.16271,
-        "is_linear": true,
-        "max_residual": 0.214
-      }
-    },
-    "ptc-38936": {
-      "plan_id": "ptc-38936",
-      "rep": "Abundance Energy",
-      "product": "Confident Renter 6",
-      "rate_type": "Fixed",
-      "term_months": 6.0,
-      "cancel_fee": 200.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 200.0,
-      "renewable": 26.0,
-      "rating": 4.0,
-      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/document/efl/5ED72EDA5CA0B890E063E9F2000AF1DF?lang=es",
-      "enroll_url": "https://join.abundanceenergy.com/signup?ref=ptc",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.12,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-38772": {
-      "plan_id": "ptc-38772",
-      "rep": "TRUE POWER",
-      "product": "TP Lubbock Power & Light 48mo 2026-06-19 #2 - Power to Choose",
-      "rate_type": "Fixed",
-      "term_months": 48.0,
-      "cancel_fee": 150.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 150.0,
-      "renewable": 15.0,
-      "rating": 1.0,
-      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/admin/efls/54A0AFD2FD727440E06320F4000A0A20/view?lang=es",
-      "enroll_url": "https://portal.truepower.com/signup?ref=ptc",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": 0.0,
-        "rate_per_kwh": 0.129,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-38866": {
-      "plan_id": "ptc-38866",
-      "rep": "TRUE POWER",
-      "product": "True Value 36",
-      "rate_type": "Fixed",
-      "term_months": 36.0,
-      "cancel_fee": 300.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 300.0,
-      "renewable": 15.0,
-      "rating": 1.0,
-      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/admin/efls/5D6F145E2CEAB1B2E063EBF2000ACC36/view?lang=es",
-      "enroll_url": "https://portal.truepower.com/signup?ref=ptc",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": 0.0,
-        "rate_per_kwh": 0.129,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-38872": {
-      "plan_id": "ptc-38872",
-      "rep": "TRUE POWER",
-      "product": "True Value 12",
-      "rate_type": "Fixed",
-      "term_months": 12.0,
-      "cancel_fee": 300.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 300.0,
-      "renewable": 15.0,
-      "rating": 1.0,
-      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/admin/efls/5D6F10F6A00EB028E063EBF2000A9E12/view?lang=es",
-      "enroll_url": "https://portal.truepower.com/signup?ref=ptc",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.119,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-38888": {
-      "plan_id": "ptc-38888",
+    "ptc-39644": {
+      "plan_id": "ptc-39644",
       "rep": "TRUE POWER",
       "product": "True Value 24",
       "rate_type": "Fixed",
@@ -815,79 +441,79 @@
       "cancel_fee_effective": 300.0,
       "renewable": 15.0,
       "rating": 1.0,
-      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/admin/efls/5E899602E11948BFE063E9F2000A399E/view?lang=es",
-      "enroll_url": "https://portal.truepower.com/signup?ref=ptc",
+      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/admin/efls/6120B4F18FB8E817E06367F0000AF903/view?lang=es",
+      "enroll_url": "http://portal.truepower.com/signup?ref=ptc",
       "efl_verified": true,
       "efl_status": "verified",
       "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.124,
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.11871,
         "is_linear": true,
-        "max_residual": 0.0
+        "max_residual": 0.214
       }
     },
-    "ptc-38564": {
-      "plan_id": "ptc-38564",
-      "rep": "Abundance Energy",
-      "product": "Confident Renter 3",
-      "rate_type": "Fixed",
-      "term_months": 3.0,
-      "cancel_fee": 200.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 200.0,
-      "renewable": 26.0,
-      "rating": 4.0,
-      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/document/efl/5E36BE01F6067F73E063E9F2000AB984?lang=es",
-      "enroll_url": "https://join.abundanceenergy.com/signup?ref=ptc",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.126,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-38168": {
-      "plan_id": "ptc-38168",
-      "rep": "CleanSky Energy",
-      "product": "Embrace Green 6",
-      "rate_type": "Fixed",
-      "term_months": 6.0,
-      "cancel_fee": 50.0,
-      "cancel_fee_per_month": false,
-      "cancel_fee_effective": 50.0,
-      "renewable": 100.0,
-      "rating": 4.0,
-      "efl_url": "https://enroll.cleanskyenergy.com//Home/EFL?productCode=RN00012108&promo=&term=6&ver=Spanish",
-      "enroll_url": "https://enroll.cleanskyenergy.com//Home/index?ProductCode=RN00012108&Promo=PTCHOOSETX&Term=6",
-      "efl_verified": true,
-      "efl_status": "verified",
-      "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.128,
-        "is_linear": true,
-        "max_residual": 0.0
-      }
-    },
-    "ptc-37841": {
-      "plan_id": "ptc-37841",
+    "ptc-39259": {
+      "plan_id": "ptc-39259",
       "rep": "TRUE POWER",
-      "product": "True Value 10",
+      "product": "True Value 36",
       "rate_type": "Fixed",
-      "term_months": 10.0,
+      "term_months": 36.0,
       "cancel_fee": 300.0,
       "cancel_fee_per_month": false,
       "cancel_fee_effective": 300.0,
       "renewable": 15.0,
       "rating": 1.0,
-      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/admin/efls/5A879F3A9A3F8667E063E1FE000AACBD/view?lang=es",
-      "enroll_url": "https://portal.truepower.com/signup?ref=PTC",
+      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/admin/efls/5F78DCCCF1761873E063E9F2000A6AA5/view?lang=es",
+      "enroll_url": "http://portal.truepower.com/signup?ref=ptc",
       "efl_verified": true,
       "efl_status": "verified",
       "cost": {
-        "base_charge": -0.0,
-        "rate_per_kwh": 0.123,
+        "base_charge": 2.0,
+        "rate_per_kwh": 0.126,
+        "is_linear": true,
+        "max_residual": 0.0
+      }
+    },
+    "ptc-37965": {
+      "plan_id": "ptc-37965",
+      "rep": "FRONTIER UTILITIES",
+      "product": "Frontier Power Saver 3",
+      "rate_type": "Fixed",
+      "term_months": 3.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 150.0,
+      "renewable": 30.0,
+      "rating": 4.0,
+      "efl_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=SP&prodcode=FPOWSVR3&tdspcode=LPL&ppid=197814&logid=86791&filename=LPL_FPOWSVR3_20261101_0000_86791",
+      "enroll_url": "https://newenroll.frontierutilities.com/?refid=PTC_LPL&ul=1000&tdsp=LPL&utm_source=power_to_choose&utm_medium=referral&utm_campaign=PTC-PTC_LPL&utm_content=LPL&utm_term=additional_info",
+      "efl_verified": true,
+      "efl_status": "verified",
+      "cost": {
+        "base_charge": 2.0,
+        "rate_per_kwh": 0.108,
+        "is_linear": true,
+        "max_residual": 0.0
+      }
+    },
+    "ptc-37953": {
+      "plan_id": "ptc-37953",
+      "rep": "Companion Energy",
+      "product": "Companion Pro + Perks 3",
+      "rate_type": "Fixed",
+      "term_months": 3.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 150.0,
+      "renewable": 30.0,
+      "rating": 4.0,
+      "efl_url": "https://eflviewer.companionenergy.com/eflviewer.aspx?lang=SP&prodcode=CEPRPERK3&tdspcode=LPL&ppid=197884&logid=86780&filename=LPL_CEPRPERK3_20261101_0000_86780",
+      "enroll_url": "https://newenroll.companionenergy.com/?refid=PTCPERKS03&ul=1000&tdsp=LPL&utm_source=power_to_choose&utm_medium=referral&utm_campaign=PTC-PTCPERKS03&utm_content=LPL&utm_term=additional_info",
+      "efl_verified": true,
+      "efl_status": "verified",
+      "cost": {
+        "base_charge": 2.0,
+        "rate_per_kwh": 0.108,
         "is_linear": true,
         "max_residual": 0.0
       }
@@ -908,8 +534,360 @@
       "efl_verified": false,
       "efl_status": "unparseable",
       "cost": {
-        "base_charge": -5.5,
-        "rate_per_kwh": 0.15271,
+        "base_charge": -2.5,
+        "rate_per_kwh": 0.14929,
+        "is_linear": true,
+        "max_residual": 0.214
+      }
+    },
+    "ptc-36197": {
+      "plan_id": "ptc-36197",
+      "rep": "Atlantex Power",
+      "product": "Luminous 36",
+      "rate_type": "Fixed",
+      "term_months": 36.0,
+      "cancel_fee": 20.0,
+      "cancel_fee_per_month": true,
+      "cancel_fee_effective": 720.0,
+      "renewable": 35.0,
+      "rating": 2.0,
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl_SPA.aspx?RateID=3346&BrandID=3&PromoCodeID=115",
+      "enroll_url": "https://enroll.atlantexpower.com/Enrollment/Default.aspx?promoCode=ATLPTC1",
+      "efl_verified": true,
+      "efl_status": "verified",
+      "cost": {
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.17171,
+        "is_linear": true,
+        "max_residual": 0.214
+      }
+    },
+    "ptc-36243": {
+      "plan_id": "ptc-36243",
+      "rep": "SOUTHERN FEDERAL POWER LLC",
+      "product": "SoFed Ahorro Digital Plus - 12",
+      "rate_type": "Fixed",
+      "term_months": 12.0,
+      "cancel_fee": 99.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 99.0,
+      "renewable": 6.0,
+      "rating": 3.0,
+      "efl_url": "https://bit.ly/47VLphA",
+      "enroll_url": "https://southernfederal.com",
+      "efl_verified": true,
+      "efl_status": "verified",
+      "cost": {
+        "base_charge": -0.0,
+        "rate_per_kwh": 0.12,
+        "is_linear": true,
+        "max_residual": 0.0
+      }
+    },
+    "ptc-36191": {
+      "plan_id": "ptc-36191",
+      "rep": "Atlantex Power",
+      "product": "Luminous 6",
+      "rate_type": "Fixed",
+      "term_months": 6.0,
+      "cancel_fee": 20.0,
+      "cancel_fee_per_month": true,
+      "cancel_fee_effective": 120.0,
+      "renewable": 23.0,
+      "rating": 2.0,
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl_SPA.aspx?RateID=3320&BrandID=3&PromoCodeID=14",
+      "enroll_url": "https://enroll.atlantexpower.com/Enrollment/Default.aspx?promoCode=ATLPTC1",
+      "efl_verified": true,
+      "efl_status": "verified",
+      "cost": {
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.15171,
+        "is_linear": true,
+        "max_residual": 0.214
+      }
+    },
+    "ptc-36072": {
+      "plan_id": "ptc-36072",
+      "rep": "Texans Choice Power LLC",
+      "product": "Choose 12",
+      "rate_type": "Fixed",
+      "term_months": 12.0,
+      "cancel_fee": 100.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 100.0,
+      "renewable": 37.0,
+      "rating": null,
+      "efl_url": "https://signup.texanschoicepower.com/getdocument/?getproductpdf=1&productid=153966&type=EFL&title=153966_EFL&language=spanish",
+      "enroll_url": "https://signup.texanschoicepower.com/",
+      "efl_verified": false,
+      "efl_status": "unparseable",
+      "cost": {
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.13271,
+        "is_linear": true,
+        "max_residual": 0.214
+      }
+    },
+    "ptc-36074": {
+      "plan_id": "ptc-36074",
+      "rep": "Texans Choice Power LLC",
+      "product": "Choose 6",
+      "rate_type": "Fixed",
+      "term_months": 6.0,
+      "cancel_fee": 100.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 100.0,
+      "renewable": 37.0,
+      "rating": null,
+      "efl_url": "https://signup.texanschoicepower.com/getdocument/?getproductpdf=1&productid=153967&type=EFL&title=153967_EFL&language=spanish",
+      "enroll_url": "https://signup.texanschoicepower.com/",
+      "efl_verified": false,
+      "efl_status": "unparseable",
+      "cost": {
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.12571,
+        "is_linear": true,
+        "max_residual": 0.214
+      }
+    },
+    "ptc-36076": {
+      "plan_id": "ptc-36076",
+      "rep": "SPARK ENERGY LLC",
+      "product": "Choose 12",
+      "rate_type": "Fixed",
+      "term_months": 12.0,
+      "cancel_fee": 100.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 100.0,
+      "renewable": 37.0,
+      "rating": 4.0,
+      "efl_url": "https://www.sparkenergy.com/products-and-services/?getproductpdf=1&PromotionCode=PTC&ProductID=153953&type=EFL&title=Electricity+Facts+Label&language=spanish",
+      "enroll_url": "https://www.sparkenergy.com/products-and-services/?PromotionCode=PTC",
+      "efl_verified": false,
+      "efl_status": "unparseable",
+      "cost": {
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.13271,
+        "is_linear": true,
+        "max_residual": 0.214
+      }
+    },
+    "ptc-36078": {
+      "plan_id": "ptc-36078",
+      "rep": "SPARK ENERGY LLC",
+      "product": "Choose 15",
+      "rate_type": "Fixed",
+      "term_months": 15.0,
+      "cancel_fee": 100.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 100.0,
+      "renewable": 37.0,
+      "rating": 4.0,
+      "efl_url": "https://www.sparkenergy.com/products-and-services/?getproductpdf=1&PromotionCode=PTC&ProductID=153954&type=EFL&title=Electricity+Facts+Label&language=spanish",
+      "enroll_url": "https://www.sparkenergy.com/products-and-services/?PromotionCode=PTC",
+      "efl_verified": false,
+      "efl_status": "unparseable",
+      "cost": {
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.13471,
+        "is_linear": true,
+        "max_residual": 0.214
+      }
+    },
+    "ptc-36080": {
+      "plan_id": "ptc-36080",
+      "rep": "SPARK ENERGY LLC",
+      "product": "Choose 6",
+      "rate_type": "Fixed",
+      "term_months": 6.0,
+      "cancel_fee": 100.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 100.0,
+      "renewable": 37.0,
+      "rating": 4.0,
+      "efl_url": "https://www.sparkenergy.com/products-and-services/?getproductpdf=1&PromotionCode=PTC&ProductID=153955&type=EFL&title=Electricity+Facts+Label&language=spanish",
+      "enroll_url": "https://www.sparkenergy.com/products-and-services/?PromotionCode=PTC",
+      "efl_verified": false,
+      "efl_status": "unparseable",
+      "cost": {
+        "base_charge": 2.5,
+        "rate_per_kwh": 0.12571,
+        "is_linear": true,
+        "max_residual": 0.214
+      }
+    },
+    "ptc-35935": {
+      "plan_id": "ptc-35935",
+      "rep": "Companion Energy",
+      "product": "Companion + Perks 6",
+      "rate_type": "Fixed",
+      "term_months": 6.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 150.0,
+      "renewable": 30.0,
+      "rating": 4.0,
+      "efl_url": "https://eflviewer.companionenergy.com/eflviewer.aspx?lang=SP&prodcode=CEPERK6&tdspcode=LPL&ppid=198078&logid=86936&filename=LPL_CEPERK6_20261105_1400_86936",
+      "enroll_url": "https://newenroll.companionenergy.com/?refid=PTCPERKS06&ul=1000&tdsp=LPL&utm_source=power_to_choose&utm_medium=referral&utm_campaign=PTC-PTCPERKS06&utm_content=LPL&utm_term=additional_info",
+      "efl_verified": true,
+      "efl_status": "verified",
+      "cost": {
+        "base_charge": 2.0,
+        "rate_per_kwh": 0.111,
+        "is_linear": true,
+        "max_residual": 0.0
+      }
+    },
+    "ptc-35911": {
+      "plan_id": "ptc-35911",
+      "rep": "GEXA ENERGY",
+      "product": "Gexa Eco Choice 6",
+      "rate_type": "Fixed",
+      "term_months": 6.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 150.0,
+      "renewable": 100.0,
+      "rating": 4.0,
+      "efl_url": "https://eflviewer.gexaenergy.com/eflviewer.aspx?lang=SP&prodcode=GXAECOCHI6&tdspcode=LPL",
+      "enroll_url": "https://www.gexaenergy.com/P2CSP/",
+      "efl_verified": true,
+      "efl_status": "verified",
+      "cost": {
+        "base_charge": 2.0,
+        "rate_per_kwh": 0.111,
+        "is_linear": true,
+        "max_residual": 0.0
+      }
+    },
+    "ptc-35868": {
+      "plan_id": "ptc-35868",
+      "rep": "Octopus Energy",
+      "product": "Octo Simple 6",
+      "rate_type": "Fixed",
+      "term_months": 6.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 150.0,
+      "renewable": 100.0,
+      "rating": 2.0,
+      "efl_url": "https://octopusenergy.com/es/efl?productId=OCTO-SIMPLE-6&serviceProvider=LPL&loadZone=LZ_WEST",
+      "enroll_url": "https://octopusenergy.com/es/affiliate/ptc",
+      "efl_verified": false,
+      "efl_status": "unparseable",
+      "cost": {
+        "base_charge": -2.5,
+        "rate_per_kwh": 0.15329,
+        "is_linear": true,
+        "max_residual": 0.214
+      }
+    },
+    "ptc-35875": {
+      "plan_id": "ptc-35875",
+      "rep": "FRONTIER UTILITIES",
+      "product": "Frontier Power Saver 12",
+      "rate_type": "Fixed",
+      "term_months": 12.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 150.0,
+      "renewable": 30.0,
+      "rating": 4.0,
+      "efl_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=SP&prodcode=FPOWSVR12&tdspcode=LPL&ppid=197809&logid=86793&filename=LPL_FPOWSVR12_20261101_0000_86793",
+      "enroll_url": "https://newenroll.frontierutilities.com/?refid=PTC_LPL&ul=1000&tdsp=LPL&utm_source=power_to_choose&utm_medium=referral&utm_campaign=PTC-PTC_LPL&utm_content=LPL&utm_term=additional_info",
+      "efl_verified": true,
+      "efl_status": "verified",
+      "cost": {
+        "base_charge": 2.0,
+        "rate_per_kwh": 0.119,
+        "is_linear": true,
+        "max_residual": 0.0
+      }
+    },
+    "ptc-35887": {
+      "plan_id": "ptc-35887",
+      "rep": "FRONTIER UTILITIES",
+      "product": "Frontier Power Saver 6",
+      "rate_type": "Fixed",
+      "term_months": 6.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 150.0,
+      "renewable": 30.0,
+      "rating": 4.0,
+      "efl_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=SP&prodcode=FPOWSVR06&tdspcode=LPL&ppid=198076&logid=86942&filename=LPL_FPOWSVR06_20261105_1400_86942",
+      "enroll_url": "https://newenroll.frontierutilities.com/?refid=PTC_LPL&ul=1000&tdsp=LPL&utm_source=power_to_choose&utm_medium=referral&utm_campaign=PTC-PTC_LPL&utm_content=LPL&utm_term=additional_info",
+      "efl_verified": true,
+      "efl_status": "verified",
+      "cost": {
+        "base_charge": 2.0,
+        "rate_per_kwh": 0.111,
+        "is_linear": true,
+        "max_residual": 0.0
+      }
+    },
+    "ptc-35768": {
+      "plan_id": "ptc-35768",
+      "rep": "Companion Energy",
+      "product": "Companion + Perks 12",
+      "rate_type": "Fixed",
+      "term_months": 12.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 150.0,
+      "renewable": 30.0,
+      "rating": 4.0,
+      "efl_url": "https://eflviewer.companionenergy.com/eflviewer.aspx?lang=SP&prodcode=CEPERK12&tdspcode=LPL&ppid=197874&logid=86782&filename=LPL_CEPERK12_20261101_0000_86782",
+      "enroll_url": "https://newenroll.companionenergy.com/?refid=PTCPERKS12&ul=1000&tdsp=LPL&utm_source=power_to_choose&utm_medium=referral&utm_campaign=PTC-PTCPERKS12&utm_content=LPL&utm_term=additional_info",
+      "efl_verified": true,
+      "efl_status": "verified",
+      "cost": {
+        "base_charge": 2.0,
+        "rate_per_kwh": 0.119,
+        "is_linear": true,
+        "max_residual": 0.0
+      }
+    },
+    "ptc-35734": {
+      "plan_id": "ptc-35734",
+      "rep": "Octopus Energy",
+      "product": "Octo Simple 14",
+      "rate_type": "Fixed",
+      "term_months": 14.0,
+      "cancel_fee": 200.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 200.0,
+      "renewable": 100.0,
+      "rating": 2.0,
+      "efl_url": "https://octopusenergy.com/es/efl?productId=OCTO-SIMPLE-14&serviceProvider=LPL&loadZone=LZ_WEST",
+      "enroll_url": "https://octopusenergy.com/es/affiliate/ptc",
+      "efl_verified": false,
+      "efl_status": "unparseable",
+      "cost": {
+        "base_charge": -3.0,
+        "rate_per_kwh": 0.16043,
+        "is_linear": true,
+        "max_residual": 0.429
+      }
+    },
+    "ptc-35742": {
+      "plan_id": "ptc-35742",
+      "rep": "Octopus Energy",
+      "product": "Octo Simple 18",
+      "rate_type": "Fixed",
+      "term_months": 18.0,
+      "cancel_fee": 200.0,
+      "cancel_fee_per_month": false,
+      "cancel_fee_effective": 200.0,
+      "renewable": 100.0,
+      "rating": 2.0,
+      "efl_url": "https://octopusenergy.com/es/efl?productId=OCTO-SIMPLE-18&serviceProvider=LPL&loadZone=LZ_WEST",
+      "enroll_url": "https://octopusenergy.com/es/affiliate/ptc",
+      "efl_verified": false,
+      "efl_status": "unparseable",
+      "cost": {
+        "base_charge": -2.5,
+        "rate_per_kwh": 0.15929,
         "is_linear": true,
         "max_residual": 0.214
       }
@@ -917,155 +895,145 @@
   },
   "rankings": {
     "500": {
-      "top_pick_id": "ptc-33358",
+      "top_pick_id": "ptc-37965",
       "plans": [
         {
-          "plan_id": "ptc-33358",
-          "monthly_bill": 58.5,
+          "plan_id": "ptc-37965",
+          "monthly_bill": 56.0,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-32929",
-          "monthly_bill": 58.5,
+          "plan_id": "ptc-37953",
+          "monthly_bill": 56.0,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38872",
-          "monthly_bill": 59.5,
+          "plan_id": "ptc-27033",
+          "monthly_bill": 56.0,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38936",
-          "monthly_bill": 60.0,
+          "plan_id": "ptc-35911",
+          "monthly_bill": 57.5,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-37841",
-          "monthly_bill": 61.5,
+          "plan_id": "ptc-35935",
+          "monthly_bill": 57.5,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38888",
-          "monthly_bill": 62.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32932",
-          "monthly_bill": 62.5,
+          "plan_id": "ptc-35887",
+          "monthly_bill": 57.5,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36243",
-          "monthly_bill": 63.0,
+          "monthly_bill": 60.0,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38564",
-          "monthly_bill": 63.0,
+          "plan_id": "ptc-32929",
+          "monthly_bill": 60.36,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-33095",
-          "monthly_bill": 63.0,
+          "plan_id": "ptc-33358",
+          "monthly_bill": 61.36,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38168",
-          "monthly_bill": 64.0,
+          "plan_id": "ptc-35875",
+          "monthly_bill": 61.5,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-32937",
-          "monthly_bill": 64.5,
+          "plan_id": "ptc-35768",
+          "monthly_bill": 61.5,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38772",
-          "monthly_bill": 64.5,
+          "plan_id": "ptc-32903",
+          "monthly_bill": 61.5,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-32009",
-          "monthly_bill": 64.5,
+          "plan_id": "ptc-39644",
+          "monthly_bill": 61.86,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38866",
-          "monthly_bill": 64.5,
+          "plan_id": "ptc-32890",
+          "monthly_bill": 62.86,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-35421",
-          "monthly_bill": 65.5,
+          "plan_id": "ptc-32932",
+          "monthly_bill": 63.86,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-39259",
+          "monthly_bill": 65.0,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36080",
-          "monthly_bill": 66.0,
+          "monthly_bill": 65.36,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36074",
-          "monthly_bill": 66.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36376",
-          "monthly_bill": 68.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36076",
-          "monthly_bill": 68.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36072",
-          "monthly_bill": 68.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32004",
-          "monthly_bill": 68.5,
+          "monthly_bill": 65.36,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-35657",
+          "monthly_bill": 68.36,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35421",
+          "monthly_bill": 68.86,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-36076",
+          "monthly_bill": 68.86,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-36072",
+          "monthly_bill": 68.86,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-32004",
           "monthly_bill": 69.0,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-32001",
-          "monthly_bill": 69.0,
+          "monthly_bill": 69.36,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36078",
-          "monthly_bill": 69.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36375",
-          "monthly_bill": 70.0,
+          "monthly_bill": 69.86,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-37299",
-          "monthly_bill": 70.86,
+          "monthly_bill": 72.14,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-32003",
-          "monthly_bill": 72.0,
+          "monthly_bill": 72.29,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-35868",
-          "monthly_bill": 72.86,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32950",
           "monthly_bill": 74.14,
           "trustworthy_price": true
         },
@@ -1100,173 +1068,173 @@
           "trustworthy_price": true
         },
         {
+          "plan_id": "ptc-32950",
+          "monthly_bill": 74.71,
+          "trustworthy_price": true
+        },
+        {
           "plan_id": "ptc-35742",
-          "monthly_bill": 75.86,
+          "monthly_bill": 77.14,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-35734",
-          "monthly_bill": 76.64,
+          "monthly_bill": 77.21,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36191",
-          "monthly_bill": 78.0,
+          "monthly_bill": 78.36,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-34642",
-          "monthly_bill": 78.5,
+          "monthly_bill": 78.36,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36197",
-          "monthly_bill": 87.5,
+          "monthly_bill": 88.36,
           "trustworthy_price": true
         }
       ]
     },
     "1000": {
-      "top_pick_id": "ptc-33358",
+      "top_pick_id": "ptc-37965",
       "plans": [
         {
-          "plan_id": "ptc-33358",
-          "monthly_bill": 117.0,
+          "plan_id": "ptc-37965",
+          "monthly_bill": 110.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-37953",
+          "monthly_bill": 110.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-27033",
+          "monthly_bill": 110.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35911",
+          "monthly_bill": 113.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35935",
+          "monthly_bill": 113.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35887",
+          "monthly_bill": 113.0,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-32929",
-          "monthly_bill": 117.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-38872",
-          "monthly_bill": 119.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-38936",
-          "monthly_bill": 120.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-37841",
-          "monthly_bill": 123.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-38888",
-          "monthly_bill": 124.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32932",
-          "monthly_bill": 125.0,
+          "monthly_bill": 118.21,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36243",
-          "monthly_bill": 126.0,
+          "monthly_bill": 120.0,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38564",
-          "monthly_bill": 126.0,
+          "plan_id": "ptc-33358",
+          "monthly_bill": 120.21,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-33095",
-          "monthly_bill": 126.0,
+          "plan_id": "ptc-35875",
+          "monthly_bill": 121.0,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38168",
+          "plan_id": "ptc-35768",
+          "monthly_bill": 121.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-32903",
+          "monthly_bill": 121.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-39644",
+          "monthly_bill": 121.21,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-32890",
+          "monthly_bill": 123.21,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-32932",
+          "monthly_bill": 125.21,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-39259",
           "monthly_bill": 128.0,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-32937",
-          "monthly_bill": 129.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-38772",
-          "monthly_bill": 129.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32009",
-          "monthly_bill": 129.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-38866",
-          "monthly_bill": 129.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-35421",
-          "monthly_bill": 131.0,
-          "trustworthy_price": true
-        },
-        {
           "plan_id": "ptc-36080",
-          "monthly_bill": 132.0,
+          "monthly_bill": 128.21,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36074",
-          "monthly_bill": 132.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36376",
-          "monthly_bill": 136.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36076",
-          "monthly_bill": 136.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36072",
-          "monthly_bill": 136.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32004",
-          "monthly_bill": 137.0,
+          "monthly_bill": 128.21,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-35657",
-          "monthly_bill": 138.0,
+          "monthly_bill": 134.21,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35421",
+          "monthly_bill": 135.21,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-36076",
+          "monthly_bill": 135.21,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-36072",
+          "monthly_bill": 135.21,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-32004",
+          "monthly_bill": 136.0,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-32001",
-          "monthly_bill": 138.0,
+          "monthly_bill": 136.21,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36078",
-          "monthly_bill": 138.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36375",
-          "monthly_bill": 140.0,
+          "monthly_bill": 137.21,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-32003",
-          "monthly_bill": 144.0,
+          "monthly_bill": 141.57,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-37299",
-          "monthly_bill": 147.21,
+          "monthly_bill": 146.79,
           "trustworthy_price": true
         },
         {
@@ -1301,177 +1269,177 @@
         },
         {
           "plan_id": "ptc-35868",
-          "monthly_bill": 151.21,
+          "monthly_bill": 150.79,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-32950",
-          "monthly_bill": 152.79,
+          "monthly_bill": 152.43,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36191",
-          "monthly_bill": 156.0,
+          "monthly_bill": 154.21,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-34642",
-          "monthly_bill": 157.0,
+          "monthly_bill": 154.21,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-35742",
-          "monthly_bill": 157.21,
+          "monthly_bill": 156.79,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-35734",
-          "monthly_bill": 157.79,
+          "monthly_bill": 157.43,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36197",
-          "monthly_bill": 175.0,
+          "monthly_bill": 174.21,
           "trustworthy_price": true
         }
       ]
     },
     "1500": {
-      "top_pick_id": "ptc-33358",
+      "top_pick_id": "ptc-37965",
       "plans": [
         {
-          "plan_id": "ptc-33358",
-          "monthly_bill": 175.5,
+          "plan_id": "ptc-37965",
+          "monthly_bill": 164.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-37953",
+          "monthly_bill": 164.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-27033",
+          "monthly_bill": 164.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35911",
+          "monthly_bill": 168.5,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35935",
+          "monthly_bill": 168.5,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35887",
+          "monthly_bill": 168.5,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-32929",
-          "monthly_bill": 175.5,
+          "monthly_bill": 176.07,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38872",
-          "monthly_bill": 178.5,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-38936",
-          "monthly_bill": 180.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-37841",
-          "monthly_bill": 184.5,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-38888",
-          "monthly_bill": 186.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32932",
-          "monthly_bill": 187.5,
+          "plan_id": "ptc-33358",
+          "monthly_bill": 179.07,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36243",
-          "monthly_bill": 189.0,
+          "monthly_bill": 180.0,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38564",
-          "monthly_bill": 189.0,
+          "plan_id": "ptc-35875",
+          "monthly_bill": 180.5,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-33095",
-          "monthly_bill": 189.0,
+          "plan_id": "ptc-35768",
+          "monthly_bill": 180.5,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38168",
-          "monthly_bill": 192.0,
+          "plan_id": "ptc-32903",
+          "monthly_bill": 180.5,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-32937",
-          "monthly_bill": 193.5,
+          "plan_id": "ptc-39644",
+          "monthly_bill": 180.57,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38772",
-          "monthly_bill": 193.5,
+          "plan_id": "ptc-32890",
+          "monthly_bill": 183.57,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-32009",
-          "monthly_bill": 193.5,
+          "plan_id": "ptc-32932",
+          "monthly_bill": 186.57,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38866",
-          "monthly_bill": 193.5,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-35421",
-          "monthly_bill": 196.5,
+          "plan_id": "ptc-39259",
+          "monthly_bill": 191.0,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36080",
-          "monthly_bill": 198.0,
+          "monthly_bill": 191.07,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36074",
-          "monthly_bill": 198.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36376",
-          "monthly_bill": 204.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36076",
-          "monthly_bill": 204.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36072",
-          "monthly_bill": 204.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32004",
-          "monthly_bill": 205.5,
+          "monthly_bill": 191.07,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-35657",
-          "monthly_bill": 207.0,
+          "monthly_bill": 200.07,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35421",
+          "monthly_bill": 201.57,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-36076",
+          "monthly_bill": 201.57,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-36072",
+          "monthly_bill": 201.57,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-32004",
+          "monthly_bill": 203.0,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-32001",
-          "monthly_bill": 207.0,
+          "monthly_bill": 203.07,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36078",
-          "monthly_bill": 207.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36375",
-          "monthly_bill": 210.0,
+          "monthly_bill": 204.57,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-32003",
-          "monthly_bill": 216.0,
+          "monthly_bill": 210.86,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-37299",
+          "monthly_bill": 221.43,
           "trustworthy_price": true
         },
         {
@@ -1505,183 +1473,178 @@
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-37299",
-          "monthly_bill": 223.57,
-          "trustworthy_price": true
-        },
-        {
           "plan_id": "ptc-35868",
-          "monthly_bill": 229.57,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32950",
-          "monthly_bill": 231.43,
+          "monthly_bill": 227.43,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36191",
-          "monthly_bill": 234.0,
+          "monthly_bill": 230.07,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-34642",
-          "monthly_bill": 235.5,
+          "monthly_bill": 230.07,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-32950",
+          "monthly_bill": 230.14,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-35742",
-          "monthly_bill": 238.57,
+          "monthly_bill": 236.43,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-35734",
-          "monthly_bill": 238.93,
+          "monthly_bill": 237.64,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36197",
-          "monthly_bill": 262.5,
+          "monthly_bill": 260.07,
           "trustworthy_price": true
         }
       ]
     },
     "2000": {
-      "top_pick_id": "ptc-33358",
+      "top_pick_id": "ptc-37965",
       "plans": [
         {
-          "plan_id": "ptc-33358",
-          "monthly_bill": 234.0,
+          "plan_id": "ptc-37965",
+          "monthly_bill": 218.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-37953",
+          "monthly_bill": 218.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-27033",
+          "monthly_bill": 218.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35911",
+          "monthly_bill": 224.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35935",
+          "monthly_bill": 224.0,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35887",
+          "monthly_bill": 224.0,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-32929",
-          "monthly_bill": 234.0,
+          "monthly_bill": 233.93,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38872",
-          "monthly_bill": 238.0,
+          "plan_id": "ptc-33358",
+          "monthly_bill": 237.93,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38936",
-          "monthly_bill": 240.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-37841",
-          "monthly_bill": 246.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-38888",
-          "monthly_bill": 248.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32932",
-          "monthly_bill": 250.0,
+          "plan_id": "ptc-39644",
+          "monthly_bill": 239.93,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36243",
-          "monthly_bill": 252.0,
+          "monthly_bill": 240.0,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38564",
-          "monthly_bill": 252.0,
+          "plan_id": "ptc-35875",
+          "monthly_bill": 240.0,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-33095",
-          "monthly_bill": 252.0,
+          "plan_id": "ptc-35768",
+          "monthly_bill": 240.0,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38168",
-          "monthly_bill": 256.0,
+          "plan_id": "ptc-32903",
+          "monthly_bill": 240.0,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-32937",
-          "monthly_bill": 258.0,
+          "plan_id": "ptc-32890",
+          "monthly_bill": 243.93,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-38772",
-          "monthly_bill": 258.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32009",
-          "monthly_bill": 258.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-38866",
-          "monthly_bill": 258.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-35421",
-          "monthly_bill": 262.0,
+          "plan_id": "ptc-32932",
+          "monthly_bill": 247.93,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36080",
-          "monthly_bill": 264.0,
+          "monthly_bill": 253.93,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36074",
-          "monthly_bill": 264.0,
+          "monthly_bill": 253.93,
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-36376",
-          "monthly_bill": 272.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36076",
-          "monthly_bill": 272.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36072",
-          "monthly_bill": 272.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32004",
-          "monthly_bill": 274.0,
+          "plan_id": "ptc-39259",
+          "monthly_bill": 254.0,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-35657",
-          "monthly_bill": 276.0,
+          "monthly_bill": 265.93,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-35421",
+          "monthly_bill": 267.93,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-36076",
+          "monthly_bill": 267.93,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-36072",
+          "monthly_bill": 267.93,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-32001",
-          "monthly_bill": 276.0,
+          "monthly_bill": 269.93,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-32004",
+          "monthly_bill": 270.0,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36078",
-          "monthly_bill": 276.0,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-36375",
-          "monthly_bill": 280.0,
+          "monthly_bill": 271.93,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-32003",
-          "monthly_bill": 288.0,
+          "monthly_bill": 280.14,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-37299",
+          "monthly_bill": 296.07,
           "trustworthy_price": true
         },
         {
@@ -1715,49 +1678,100 @@
           "trustworthy_price": true
         },
         {
-          "plan_id": "ptc-37299",
-          "monthly_bill": 299.93,
-          "trustworthy_price": true
-        },
-        {
           "plan_id": "ptc-35868",
-          "monthly_bill": 307.93,
-          "trustworthy_price": true
-        },
-        {
-          "plan_id": "ptc-32950",
-          "monthly_bill": 310.07,
+          "monthly_bill": 304.07,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36191",
-          "monthly_bill": 312.0,
+          "monthly_bill": 305.93,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-34642",
-          "monthly_bill": 314.0,
+          "monthly_bill": 305.93,
+          "trustworthy_price": true
+        },
+        {
+          "plan_id": "ptc-32950",
+          "monthly_bill": 307.86,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-35742",
-          "monthly_bill": 319.93,
+          "monthly_bill": 316.07,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-35734",
-          "monthly_bill": 320.07,
+          "monthly_bill": 317.86,
           "trustworthy_price": true
         },
         {
           "plan_id": "ptc-36197",
-          "monthly_bill": 350.0,
+          "monthly_bill": 345.93,
           "trustworthy_price": true
         }
       ]
     }
   },
   "autopsies": [
+    {
+      "plan_id": "ptc-24678",
+      "rep": "JUST ENERGY",
+      "product": "Smart Choice - 12",
+      "reason_codes": [
+        "BILL_CREDIT"
+      ],
+      "verdicts": [
+        "Has a bill credit or usage fee \u2014 the advertised price depends on hitting a specific usage, and you pay more if you miss it."
+      ],
+      "rates": {
+        "500": 0.244,
+        "1000": 0.119,
+        "2000": 0.182
+      },
+      "bills": {
+        "500": 122.0,
+        "1000": 119.0,
+        "2000": 364.0
+      },
+      "term_months": 12.0,
+      "cancel_fee": 175.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=BHXZlePVhiw=&RCID=gNASPlhlupI=&L=jfm4E/YMcQk=",
+      "is_linear": false
+    },
+    {
+      "plan_id": "ptc-23965",
+      "rep": "JUST ENERGY",
+      "product": "Sustainable Living Bundle - 3",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.116,
+        "1000": 0.11,
+        "2000": 0.106
+      },
+      "bills": {
+        "500": 58.0,
+        "1000": 110.0,
+        "2000": 212.0
+      },
+      "term_months": 3.0,
+      "cancel_fee": 175.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=ggQMSqEiKnw=&RCID=gNASPlhlupI=&L=jfm4E/YMcQk=",
+      "is_linear": true
+    },
     {
       "plan_id": "ptc-22780",
       "rep": "AMIGO ENERGY",
@@ -1785,62 +1799,6 @@
       "rate_type": "Fixed",
       "efl_url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=c+WwLiGtG8g=&RCID=rv5fvOkFHh4=&L=jfm4E/YMcQk=",
       "is_linear": false
-    },
-    {
-      "plan_id": "ptc-23965",
-      "rep": "JUST ENERGY",
-      "product": "Sustainable Living Bundle - 3",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.114,
-        "1000": 0.11,
-        "2000": 0.108
-      },
-      "bills": {
-        "500": 57.0,
-        "1000": 110.0,
-        "2000": 216.0
-      },
-      "term_months": 3.0,
-      "cancel_fee": 175.0,
-      "cancel_fee_per_month": false,
-      "renewable": 22.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=ggQMSqEiKnw=&RCID=gNASPlhlupI=&L=jfm4E/YMcQk=",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-22155",
-      "rep": "TARA ENERGY",
-      "product": "Sustainable Home Bundle - 3",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.115,
-        "1000": 0.111,
-        "2000": 0.109
-      },
-      "bills": {
-        "500": 57.5,
-        "1000": 111.0,
-        "2000": 218.0
-      },
-      "term_months": 3.0,
-      "cancel_fee": 175.0,
-      "cancel_fee_per_month": false,
-      "renewable": 22.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=oTy5Xge4DTw=&RCID=cacW2cvK/I0=&L=jfm4E/YMcQk=",
-      "is_linear": true
     },
     {
       "plan_id": "ptc-22166",
@@ -1871,6 +1829,34 @@
       "is_linear": false
     },
     {
+      "plan_id": "ptc-22155",
+      "rep": "TARA ENERGY",
+      "product": "Sustainable Home Bundle - 3",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.117,
+        "1000": 0.111,
+        "2000": 0.107
+      },
+      "bills": {
+        "500": 58.5,
+        "1000": 111.0,
+        "2000": 214.0
+      },
+      "term_months": 3.0,
+      "cancel_fee": 175.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=oTy5Xge4DTw=&RCID=cacW2cvK/I0=&L=jfm4E/YMcQk=",
+      "is_linear": true
+    },
+    {
       "plan_id": "ptc-22147",
       "rep": "AMIGO ENERGY",
       "product": "Sustainable Lifestyle - 3",
@@ -1881,14 +1867,14 @@
         "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
       ],
       "rates": {
-        "500": 0.115,
+        "500": 0.117,
         "1000": 0.111,
-        "2000": 0.109
+        "2000": 0.107
       },
       "bills": {
-        "500": 57.5,
+        "500": 58.5,
         "1000": 111.0,
-        "2000": 218.0
+        "2000": 214.0
       },
       "term_months": 3.0,
       "cancel_fee": 175.0,
@@ -1897,62 +1883,6 @@
       "rate_type": "Fixed",
       "efl_url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=6/PVLHlu0G0=&RCID=rv5fvOkFHh4=&L=jfm4E/YMcQk=",
       "is_linear": true
-    },
-    {
-      "plan_id": "ptc-27033",
-      "rep": "GEXA ENERGY",
-      "product": "Gexa Eco Choice 3",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.112,
-        "1000": 0.11,
-        "2000": 0.109
-      },
-      "bills": {
-        "500": 56.0,
-        "1000": 110.0,
-        "2000": 218.0
-      },
-      "term_months": 3.0,
-      "cancel_fee": 150.0,
-      "cancel_fee_per_month": false,
-      "renewable": 100.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://eflviewer.gexaenergy.com/eflviewer.aspx?lang=SP&prodcode=GXAECOCHI3&tdspcode=LPL&ppid=197815&logid=86836&filename=LPL_GXAECOCHI3_20261101_0000_86836",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-24678",
-      "rep": "JUST ENERGY",
-      "product": "Smart Choice - 12",
-      "reason_codes": [
-        "BILL_CREDIT"
-      ],
-      "verdicts": [
-        "Has a bill credit or usage fee \u2014 the advertised price depends on hitting a specific usage, and you pay more if you miss it."
-      ],
-      "rates": {
-        "500": 0.244,
-        "1000": 0.119,
-        "2000": 0.182
-      },
-      "bills": {
-        "500": 122.0,
-        "1000": 119.0,
-        "2000": 364.0
-      },
-      "term_months": 12.0,
-      "cancel_fee": 175.0,
-      "cancel_fee_per_month": false,
-      "renewable": 22.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=BHXZlePVhiw=&RCID=gNASPlhlupI=&L=jfm4E/YMcQk=",
-      "is_linear": false
     },
     {
       "plan_id": "ptc-34987",
@@ -1967,21 +1897,21 @@
         "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
       ],
       "rates": {
-        "500": 0.128,
+        "500": 0.131,
         "1000": 0.118,
-        "2000": 0.113
+        "2000": 0.112
       },
       "bills": {
-        "500": 64.0,
+        "500": 65.5,
         "1000": 118.0,
-        "2000": 226.0
+        "2000": 224.0
       },
       "term_months": 12.0,
       "cancel_fee": 15.0,
       "cancel_fee_per_month": true,
       "renewable": 100.0,
       "rate_type": "Fixed",
-      "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=47741&ver=spanish",
+      "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48514&ver=spanish",
       "is_linear": true
     },
     {
@@ -1998,13 +1928,13 @@
       ],
       "rates": {
         "500": 0.135,
-        "1000": 0.125,
-        "2000": 0.12
+        "1000": 0.122,
+        "2000": 0.116
       },
       "bills": {
         "500": 67.5,
-        "1000": 125.0,
-        "2000": 240.0
+        "1000": 122.0,
+        "2000": 232.0
       },
       "term_months": 24.0,
       "cancel_fee": 15.0,
@@ -2027,14 +1957,14 @@
         "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
       ],
       "rates": {
-        "500": 0.14,
-        "1000": 0.13,
-        "2000": 0.125
+        "500": 0.142,
+        "1000": 0.129,
+        "2000": 0.123
       },
       "bills": {
-        "500": 70.0,
-        "1000": 130.0,
-        "2000": 250.0
+        "500": 71.0,
+        "1000": 129.0,
+        "2000": 246.0
       },
       "term_months": 36.0,
       "cancel_fee": 15.0,
@@ -2042,6 +1972,62 @@
       "renewable": 100.0,
       "rate_type": "Fixed",
       "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=47700&ver=spanish",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-34553",
+      "rep": "RELIANT",
+      "product": "Reliant Power On 12 plan",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.14,
+        "1000": 0.132,
+        "2000": 0.128
+      },
+      "bills": {
+        "500": 70.0,
+        "1000": 132.0,
+        "2000": 256.0
+      },
+      "term_months": 12.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.reliant.com/defl/R1F00200425044A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-34580",
+      "rep": "DIRECT ENERGY",
+      "product": "Autopay Texas 24",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.138,
+        "1000": 0.136,
+        "2000": 0.134
+      },
+      "bills": {
+        "500": 69.0,
+        "1000": 136.0,
+        "2000": 268.0
+      },
+      "term_months": 24.0,
+      "cancel_fee": 295.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://m-api.directenergy.com/de-mobile-oam-services/defl/D1F00200276044A.pdf",
       "is_linear": true
     },
     {
@@ -2055,14 +2041,14 @@
         "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
       ],
       "rates": {
-        "500": 0.149,
-        "1000": 0.144,
-        "2000": 0.141
+        "500": 0.151,
+        "1000": 0.143,
+        "2000": 0.14
       },
       "bills": {
-        "500": 74.5,
-        "1000": 144.0,
-        "2000": 282.0
+        "500": 75.5,
+        "1000": 143.0,
+        "2000": 280.0
       },
       "term_months": 24.0,
       "cancel_fee": 200.0,
@@ -2083,14 +2069,14 @@
         "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
       ],
       "rates": {
-        "500": 0.142,
-        "1000": 0.137,
-        "2000": 0.134
+        "500": 0.143,
+        "1000": 0.136,
+        "2000": 0.132
       },
       "bills": {
-        "500": 71.0,
-        "1000": 137.0,
-        "2000": 268.0
+        "500": 71.5,
+        "1000": 136.0,
+        "2000": 264.0
       },
       "term_months": 12.0,
       "cancel_fee": 200.0,
@@ -2145,21 +2131,21 @@
         "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
       ],
       "rates": {
-        "500": 0.158,
-        "1000": 0.148,
-        "2000": 0.143
+        "500": 0.152,
+        "1000": 0.142,
+        "2000": 0.137
       },
       "bills": {
-        "500": 79.0,
-        "1000": 148.0,
-        "2000": 286.0
+        "500": 76.0,
+        "1000": 142.0,
+        "2000": 274.0
       },
       "term_months": 0.0,
       "cancel_fee": 0.0,
       "cancel_fee_per_month": false,
       "renewable": 15.0,
       "rate_type": "Variable",
-      "efl_url": "https://neccoopenergy.com/wp-content/uploads/2026/10/EFL-11-1-26-RESIDENTIAL-LUBBOCK.pdf",
+      "efl_url": "https://neccoopenergy.com/wp-content/uploads/2026/11/EFL-12-1-26-RESIDENTIAL-LUBBOCK.pdf",
       "is_linear": true
     },
     {
@@ -2191,6 +2177,34 @@
       "is_linear": false
     },
     {
+      "plan_id": "ptc-33433",
+      "rep": "Discount Power",
+      "product": "Saver 24",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.134,
+        "1000": 0.132,
+        "2000": 0.13
+      },
+      "bills": {
+        "500": 67.0,
+        "1000": 132.0,
+        "2000": 260.0
+      },
+      "term_months": 24.0,
+      "cancel_fee": 295.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.discountpowertx.com/defl/M1F00200405272A.pdf",
+      "is_linear": true
+    },
+    {
       "plan_id": "ptc-33310",
       "rep": "CHARIOT ENERGY",
       "product": "Chariot Freedom",
@@ -2201,27 +2215,27 @@
         "Variable rate \u2014 the price can change month to month with no cap."
       ],
       "rates": {
-        "500": 0.159,
-        "1000": 0.159,
-        "2000": 0.159
+        "500": 0.172,
+        "1000": 0.169,
+        "2000": 0.168
       },
       "bills": {
-        "500": 79.5,
-        "1000": 159.0,
-        "2000": 318.0
+        "500": 86.0,
+        "1000": 169.0,
+        "2000": 336.0
       },
       "term_months": 0.0,
       "cancel_fee": 0.0,
       "cancel_fee_per_month": false,
       "renewable": 100.0,
       "rate_type": "Variable",
-      "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48091&ver=spanish",
+      "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48394&ver=spanish",
       "is_linear": true
     },
     {
-      "plan_id": "ptc-32903",
-      "rep": "GEXA ENERGY",
-      "product": "Gexa Eco Choice 12",
+      "plan_id": "ptc-33201",
+      "rep": "CIRRO ENERGY",
+      "product": "Smart Simple 24",
       "reason_codes": [
         "BASE_CHARGE"
       ],
@@ -2229,21 +2243,161 @@
         "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
       ],
       "rates": {
-        "500": 0.123,
-        "1000": 0.121,
-        "2000": 0.12
+        "500": 0.134,
+        "1000": 0.132,
+        "2000": 0.13
       },
       "bills": {
-        "500": 61.5,
-        "1000": 121.0,
-        "2000": 240.0
+        "500": 67.0,
+        "1000": 132.0,
+        "2000": 260.0
+      },
+      "term_months": 24.0,
+      "cancel_fee": 295.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.cirroenergy.com/defl/M1F00205744918A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-32009",
+      "rep": "CHAMPION ENERGY SERVICES LLC",
+      "product": "Champ Saver-24",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.129,
+        "1000": 0.127,
+        "2000": 0.125
+      },
+      "bills": {
+        "500": 64.5,
+        "1000": 127.0,
+        "2000": 250.0
+      },
+      "term_months": 24.0,
+      "cancel_fee": 250.0,
+      "cancel_fee_per_month": false,
+      "renewable": 25.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://docs.championenergyservices.com/ExternalDocs?planname=PN6179&state=TX&language=ES",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-32907",
+      "rep": "GREEN MOUNTAIN ENERGY COMPANY",
+      "product": "Pollution Free e-Plus 12 Choice",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.139,
+        "1000": 0.137,
+        "2000": 0.135
+      },
+      "bills": {
+        "500": 69.5,
+        "1000": 137.0,
+        "2000": 270.0
       },
       "term_months": 12.0,
       "cancel_fee": 150.0,
       "cancel_fee_per_month": false,
       "renewable": 100.0,
       "rate_type": "Fixed",
-      "efl_url": "https://eflviewer.gexaenergy.com/eflviewer.aspx?lang=SP&prodcode=GXAECOCHI12&tdspcode=LPL&ppid=197810&logid=86838&filename=LPL_GXAECOCHI12_20261101_0000_86838",
+      "efl_url": "https://signup.greenmountain.com/defl/G1F00200400570A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-32916",
+      "rep": "DIRECT ENERGY",
+      "product": "Autopay Texas 12",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.134,
+        "1000": 0.132,
+        "2000": 0.13
+      },
+      "bills": {
+        "500": 67.0,
+        "1000": 132.0,
+        "2000": 260.0
+      },
+      "term_months": 12.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://m-api.directenergy.com/de-mobile-oam-services/defl/D1F00200276000A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-32917",
+      "rep": "CIRRO ENERGY",
+      "product": "Smart Simple 12",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.129,
+        "1000": 0.127,
+        "2000": 0.125
+      },
+      "bills": {
+        "500": 64.5,
+        "1000": 127.0,
+        "2000": 250.0
+      },
+      "term_months": 12.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.cirroenergy.com/defl/M1F00200275800A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-32921",
+      "rep": "Discount Power",
+      "product": "Saver 12",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.129,
+        "1000": 0.127,
+        "2000": 0.125
+      },
+      "bills": {
+        "500": 64.5,
+        "1000": 127.0,
+        "2000": 250.0
+      },
+      "term_months": 12.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.discountpowertx.com/defl/M1F00200405420A.pdf",
       "is_linear": true
     },
     {
@@ -2287,27 +2441,55 @@
         "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
       ],
       "rates": {
-        "500": 0.166,
-        "1000": 0.128,
-        "2000": 0.137
+        "500": 0.162,
+        "1000": 0.124,
+        "2000": 0.133
       },
       "bills": {
-        "500": 83.0,
-        "1000": 128.0,
-        "2000": 274.0
+        "500": 81.0,
+        "1000": 124.0,
+        "2000": 266.0
       },
       "term_months": 12.0,
       "cancel_fee": 150.0,
       "cancel_fee_per_month": false,
       "renewable": 100.0,
       "rate_type": "Fixed",
-      "efl_url": "https://www.constellation.com/bin/residential/GetContractVersionPDF?versionNum=5051313",
+      "efl_url": "https://www.constellation.com/bin/residential/GetContractVersionPDF?versionNum=5062146",
       "is_linear": false
+    },
+    {
+      "plan_id": "ptc-32937",
+      "rep": "CHAMPION ENERGY SERVICES LLC",
+      "product": "Champ Saver-12",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.132,
+        "1000": 0.13,
+        "2000": 0.128
+      },
+      "bills": {
+        "500": 66.0,
+        "1000": 130.0,
+        "2000": 256.0
+      },
+      "term_months": 12.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "renewable": 25.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://docs.championenergyservices.com/ExternalDocs?planname=PN6174&state=TX&language=ES",
+      "is_linear": true
     },
     {
       "plan_id": "ptc-32963",
       "rep": "SOUTHERN FEDERAL POWER LLC",
-      "product": "Sofed Salida F\u00e1cil Fija - 8",
+      "product": "Sofed Salida F\u00e1cil Fija - 6",
       "reason_codes": [
         "BASE_CHARGE"
       ],
@@ -2317,47 +2499,19 @@
       "rates": {
         "500": 0.121,
         "1000": 0.116,
-        "2000": 0.113
+        "2000": 0.114
       },
       "bills": {
         "500": 60.5,
         "1000": 116.0,
-        "2000": 226.0
+        "2000": 228.0
       },
-      "term_months": 8.0,
+      "term_months": 6.0,
       "cancel_fee": 99.0,
       "cancel_fee_per_month": false,
       "renewable": 6.0,
       "rate_type": "Fixed",
-      "efl_url": "https://bit.ly/3WedCgM",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-32964",
-      "rep": "SOUTHERN FEDERAL POWER LLC",
-      "product": "Sofed Salida F\u00e1cil Fija - 15",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.126,
-        "1000": 0.121,
-        "2000": 0.119
-      },
-      "bills": {
-        "500": 63.0,
-        "1000": 121.0,
-        "2000": 238.0
-      },
-      "term_months": 15.0,
-      "cancel_fee": 99.0,
-      "cancel_fee_per_month": false,
-      "renewable": 6.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://bit.ly/4hl98NM",
+      "efl_url": "https://bit.ly/4jdmnB6",
       "is_linear": true
     },
     {
@@ -2372,13 +2526,13 @@
       ],
       "rates": {
         "500": 0.129,
-        "1000": 0.129,
-        "2000": 0.129
+        "1000": 0.126,
+        "2000": 0.125
       },
       "bills": {
         "500": 64.5,
-        "1000": 129.0,
-        "2000": 258.0
+        "1000": 126.0,
+        "2000": 250.0
       },
       "term_months": 24.0,
       "cancel_fee": 150.0,
@@ -2386,6 +2540,706 @@
       "renewable": 25.0,
       "rate_type": "Fixed",
       "efl_url": "https://docs.championenergyservices.com/ExternalDocs?planname=PN6176&state=TX&language=ES",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-33135",
+      "rep": "SOUTHERN FEDERAL POWER LLC",
+      "product": "SoFed Pru\u00e9banos Ahora - 3",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.116,
+        "1000": 0.111,
+        "2000": 0.109
+      },
+      "bills": {
+        "500": 58.0,
+        "1000": 111.0,
+        "2000": 218.0
+      },
+      "term_months": 3.0,
+      "cancel_fee": 0.0,
+      "cancel_fee_per_month": false,
+      "renewable": 6.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://bit.ly/4sFljsC",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-33186",
+      "rep": "RELIANT",
+      "product": "Reliant Power on 24 Plan",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.145,
+        "1000": 0.137,
+        "2000": 0.133
+      },
+      "bills": {
+        "500": 72.5,
+        "1000": 137.0,
+        "2000": 266.0
+      },
+      "term_months": 24.0,
+      "cancel_fee": 295.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.reliant.com/defl/R1F00200425028A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-31849",
+      "rep": "CIRRO ENERGY",
+      "product": "Smart Simple 8",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.127,
+        "1000": 0.125,
+        "2000": 0.123
+      },
+      "bills": {
+        "500": 63.5,
+        "1000": 125.0,
+        "2000": 246.0
+      },
+      "term_months": 8.0,
+      "cancel_fee": 75.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.cirroenergy.com/defl/M1F00200275892A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-39573",
+      "rep": "RELIANT",
+      "product": "Reliant Power On 7 Plan",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.134,
+        "1000": 0.126,
+        "2000": 0.122
+      },
+      "bills": {
+        "500": 67.0,
+        "1000": 126.0,
+        "2000": 244.0
+      },
+      "term_months": 7.0,
+      "cancel_fee": 75.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.reliant.com/defl/R1F00201594240A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-39481",
+      "rep": "Abundance Energy",
+      "product": "Straight Forward 12",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.139,
+        "1000": 0.132,
+        "2000": 0.128
+      },
+      "bills": {
+        "500": 69.5,
+        "1000": 132.0,
+        "2000": 256.0
+      },
+      "term_months": 12.0,
+      "cancel_fee": 200.0,
+      "cancel_fee_per_month": false,
+      "renewable": 26.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/document/efl/6067EB1499FBED35E06367F0000A2196?lang=es",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-39483",
+      "rep": "Abundance Energy",
+      "product": "Confident Renter 12",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.133,
+        "1000": 0.131,
+        "2000": 0.129
+      },
+      "bills": {
+        "500": 66.5,
+        "1000": 131.0,
+        "2000": 258.0
+      },
+      "term_months": 12.0,
+      "cancel_fee": 200.0,
+      "cancel_fee_per_month": false,
+      "renewable": 26.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/document/efl/606803F3A264B9DFE06367F0000A9862?lang=es",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-39485",
+      "rep": "GREEN MOUNTAIN ENERGY COMPANY",
+      "product": "Pollution Free e-Plus 13 Choice",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.138,
+        "1000": 0.136,
+        "2000": 0.134
+      },
+      "bills": {
+        "500": 69.0,
+        "1000": 136.0,
+        "2000": 268.0
+      },
+      "term_months": 13.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "renewable": 100.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://signup.greenmountain.com/defl/G1F00200400744A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-39553",
+      "rep": "DIRECT ENERGY",
+      "product": "Autopay Texas 7",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.126,
+        "1000": 0.124,
+        "2000": 0.122
+      },
+      "bills": {
+        "500": 63.0,
+        "1000": 124.0,
+        "2000": 244.0
+      },
+      "term_months": 7.0,
+      "cancel_fee": 75.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://m-api.directenergy.com/de-mobile-oam-services/defl/D1F00201594100A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-39417",
+      "rep": "CIRRO ENERGY",
+      "product": "Smart Simple 13",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.129,
+        "1000": 0.127,
+        "2000": 0.125
+      },
+      "bills": {
+        "500": 64.5,
+        "1000": 127.0,
+        "2000": 250.0
+      },
+      "term_months": 13.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.cirroenergy.com/defl/M1F00200275852A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-39465",
+      "rep": "Discount Power",
+      "product": "Saver 13",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.13,
+        "1000": 0.128,
+        "2000": 0.126
+      },
+      "bills": {
+        "500": 65.0,
+        "1000": 128.0,
+        "2000": 252.0
+      },
+      "term_months": 13.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.discountpowertx.com/defl/M1F00200405246A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-39445",
+      "rep": "Abundance Energy",
+      "product": "Confident Renter 6",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.122,
+        "1000": 0.12,
+        "2000": 0.118
+      },
+      "bills": {
+        "500": 61.0,
+        "1000": 120.0,
+        "2000": 236.0
+      },
+      "term_months": 6.0,
+      "cancel_fee": 200.0,
+      "cancel_fee_per_month": false,
+      "renewable": 26.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/document/efl/606808FF72B9DE07E06367F0000A2022?lang=es",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-39447",
+      "rep": "Abundance Energy",
+      "product": "Straight Forward 24",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.143,
+        "1000": 0.136,
+        "2000": 0.132
+      },
+      "bills": {
+        "500": 71.5,
+        "1000": 136.0,
+        "2000": 264.0
+      },
+      "term_months": 24.0,
+      "cancel_fee": 200.0,
+      "cancel_fee_per_month": false,
+      "renewable": 26.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/document/efl/60680F340364144BE06367F0000AB2BD?lang=es",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-39449",
+      "rep": "Abundance Energy",
+      "product": "Straight Forward 36",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.147,
+        "1000": 0.139,
+        "2000": 0.136
+      },
+      "bills": {
+        "500": 73.5,
+        "1000": 139.0,
+        "2000": 272.0
+      },
+      "term_months": 36.0,
+      "cancel_fee": 200.0,
+      "cancel_fee_per_month": false,
+      "renewable": 26.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/document/efl/6068014C361FA11DE06367F0000AB997?lang=es",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-39387",
+      "rep": "TRUE POWER",
+      "product": "True Value 12",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.119,
+        "1000": 0.117,
+        "2000": 0.115
+      },
+      "bills": {
+        "500": 59.5,
+        "1000": 117.0,
+        "2000": 230.0
+      },
+      "term_months": 12.0,
+      "cancel_fee": 300.0,
+      "cancel_fee_per_month": false,
+      "renewable": 15.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/admin/efls/6031EA9B8E1C44AFE063E9F2000A0517/view?lang=es",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-39389",
+      "rep": "DIRECT ENERGY",
+      "product": "Autopay Texas 18",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.134,
+        "1000": 0.132,
+        "2000": 0.13
+      },
+      "bills": {
+        "500": 67.0,
+        "1000": 132.0,
+        "2000": 260.0
+      },
+      "term_months": 18.0,
+      "cancel_fee": 180.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://m-api.directenergy.com/de-mobile-oam-services/defl/D1F00200276014A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-38527",
+      "rep": "RELIANT",
+      "product": "Reliant Power On 13",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.14,
+        "1000": 0.132,
+        "2000": 0.128
+      },
+      "bills": {
+        "500": 70.0,
+        "1000": 132.0,
+        "2000": 256.0
+      },
+      "term_months": 13.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.reliant.com/defl/R1F00200425132A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-38601",
+      "rep": "GREEN MOUNTAIN ENERGY COMPANY",
+      "product": "Pollution Free e-Plus 8 Choice",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.136,
+        "1000": 0.134,
+        "2000": 0.132
+      },
+      "bills": {
+        "500": 68.0,
+        "1000": 134.0,
+        "2000": 264.0
+      },
+      "term_months": 8.0,
+      "cancel_fee": 75.0,
+      "cancel_fee_per_month": false,
+      "renewable": 100.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://signup.greenmountain.com/defl/G1F00200400378A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-38602",
+      "rep": "GREEN MOUNTAIN ENERGY COMPANY",
+      "product": "Pollution Free e-Plus 24 Choice",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.143,
+        "1000": 0.141,
+        "2000": 0.139
+      },
+      "bills": {
+        "500": 71.5,
+        "1000": 141.0,
+        "2000": 278.0
+      },
+      "term_months": 24.0,
+      "cancel_fee": 295.0,
+      "cancel_fee_per_month": false,
+      "renewable": 100.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://signup.greenmountain.com/defl/G1F00200400606A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-38904",
+      "rep": "Discount Power",
+      "product": "Saver 8",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.127,
+        "1000": 0.125,
+        "2000": 0.123
+      },
+      "bills": {
+        "500": 63.5,
+        "1000": 125.0,
+        "2000": 246.0
+      },
+      "term_months": 8.0,
+      "cancel_fee": 75.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.discountpowertx.com/defl/M1F00200405552A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-38515",
+      "rep": "DIRECT ENERGY",
+      "product": "Autopay Texas 13",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.133,
+        "1000": 0.131,
+        "2000": 0.129
+      },
+      "bills": {
+        "500": 66.5,
+        "1000": 131.0,
+        "2000": 258.0
+      },
+      "term_months": 13.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://m-api.directenergy.com/de-mobile-oam-services/defl/D1F00200275968A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-38168",
+      "rep": "CleanSky Energy",
+      "product": "Embrace Green 6",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.134,
+        "1000": 0.132,
+        "2000": 0.13
+      },
+      "bills": {
+        "500": 67.0,
+        "1000": 132.0,
+        "2000": 260.0
+      },
+      "term_months": 6.0,
+      "cancel_fee": 50.0,
+      "cancel_fee_per_month": false,
+      "renewable": 100.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://enroll.cleanskyenergy.com//Home/EFL?productCode=RN00008016&promo=PTCHOOSETX&term=6&ver=Spanish",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-37199",
+      "rep": "CIRRO ENERGY",
+      "product": "Smart Simple 18",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.131,
+        "1000": 0.129,
+        "2000": 0.127
+      },
+      "bills": {
+        "500": 65.5,
+        "1000": 129.0,
+        "2000": 254.0
+      },
+      "term_months": 18.0,
+      "cancel_fee": 180.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.cirroenergy.com/defl/M1F00200275876A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-37215",
+      "rep": "Discount Power",
+      "product": "Saver 18",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.131,
+        "1000": 0.129,
+        "2000": 0.127
+      },
+      "bills": {
+        "500": 65.5,
+        "1000": 129.0,
+        "2000": 254.0
+      },
+      "term_months": 18.0,
+      "cancel_fee": 180.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.discountpowertx.com/defl/M1F00200405594A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-36375",
+      "rep": "CleanSky Energy",
+      "product": "Embrace Green 24",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.143,
+        "1000": 0.141,
+        "2000": 0.139
+      },
+      "bills": {
+        "500": 71.5,
+        "1000": 141.0,
+        "2000": 278.0
+      },
+      "term_months": 24.0,
+      "cancel_fee": 150.0,
+      "cancel_fee_per_month": false,
+      "renewable": 100.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://enroll.cleanskyenergy.com//Home/EFL?productCode=RN00012090&promo=PTCHOOSETX&term=24&ver=Spanish",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-36376",
+      "rep": "CleanSky Energy",
+      "product": "Embrace Green 12",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.138,
+        "1000": 0.136,
+        "2000": 0.134
+      },
+      "bills": {
+        "500": 69.0,
+        "1000": 136.0,
+        "2000": 268.0
+      },
+      "term_months": 12.0,
+      "cancel_fee": 75.0,
+      "cancel_fee_per_month": false,
+      "renewable": 100.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://enroll.cleanskyenergy.com//Home/EFL?productCode=RN00012086&promo=PTCHOOSETX&term=12&ver=Spanish",
       "is_linear": true
     },
     {
@@ -2429,21 +3283,21 @@
         "Has a bill credit or usage fee \u2014 the advertised price depends on hitting a specific usage, and you pay more if you miss it."
       ],
       "rates": {
-        "500": 0.202,
-        "1000": 0.077,
-        "2000": 0.14
+        "500": 0.204,
+        "1000": 0.076,
+        "2000": 0.138
       },
       "bills": {
-        "500": 101.0,
-        "1000": 77.0,
-        "2000": 280.0
+        "500": 102.0,
+        "1000": 76.0,
+        "2000": 276.0
       },
       "term_months": 12.0,
       "cancel_fee": 15.0,
       "cancel_fee_per_month": true,
       "renewable": 100.0,
       "rate_type": "Fixed",
-      "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=47898&ver=spanish",
+      "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48691&ver=spanish",
       "is_linear": false
     },
     {
@@ -2477,6 +3331,90 @@
       "is_linear": false
     },
     {
+      "plan_id": "ptc-35985",
+      "rep": "SOUTHERN FEDERAL POWER LLC",
+      "product": "SoFed Mejor Tarifa \u2013 18",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.133,
+        "1000": 0.128,
+        "2000": 0.126
+      },
+      "bills": {
+        "500": 66.5,
+        "1000": 128.0,
+        "2000": 252.0
+      },
+      "term_months": 18.0,
+      "cancel_fee": 249.0,
+      "cancel_fee_per_month": false,
+      "renewable": 6.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://bit.ly/4j3jkv1",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-36091",
+      "rep": "RELIANT",
+      "product": "Reliant Power On 18",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.141,
+        "1000": 0.133,
+        "2000": 0.129
+      },
+      "bills": {
+        "500": 70.5,
+        "1000": 133.0,
+        "2000": 258.0
+      },
+      "term_months": 18.0,
+      "cancel_fee": 180.0,
+      "cancel_fee_per_month": false,
+      "renewable": 22.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://www.reliant.com/defl/R1F00200425084A.pdf",
+      "is_linear": true
+    },
+    {
+      "plan_id": "ptc-36094",
+      "rep": "GREEN MOUNTAIN ENERGY COMPANY",
+      "product": "Pollution Free e-Plus 18 Choice",
+      "reason_codes": [
+        "BASE_CHARGE"
+      ],
+      "verdicts": [
+        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
+      ],
+      "rates": {
+        "500": 0.147,
+        "1000": 0.139,
+        "2000": 0.135
+      },
+      "bills": {
+        "500": 73.5,
+        "1000": 139.0,
+        "2000": 270.0
+      },
+      "term_months": 18.0,
+      "cancel_fee": 180.0,
+      "cancel_fee_per_month": false,
+      "renewable": 100.0,
+      "rate_type": "Fixed",
+      "efl_url": "https://signup.greenmountain.com/defl/G1F00200400355A.pdf",
+      "is_linear": true
+    },
+    {
       "plan_id": "ptc-35931",
       "rep": "SOUTHERN FEDERAL POWER LLC",
       "product": "SoFed Mejor Tarifa \u2013 36",
@@ -2489,133 +3427,21 @@
         "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
       ],
       "rates": {
-        "500": 0.135,
-        "1000": 0.13,
-        "2000": 0.128
+        "500": 0.146,
+        "1000": 0.141,
+        "2000": 0.139
       },
       "bills": {
-        "500": 67.5,
-        "1000": 130.0,
-        "2000": 256.0
+        "500": 73.0,
+        "1000": 141.0,
+        "2000": 278.0
       },
       "term_months": 36.0,
       "cancel_fee": 249.0,
       "cancel_fee_per_month": false,
       "renewable": 6.0,
       "rate_type": "Variable",
-      "efl_url": "https://bit.ly/3UZ5ccD",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-35935",
-      "rep": "Companion Energy",
-      "product": "Companion + Perks 8",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.117,
-        "1000": 0.115,
-        "2000": 0.114
-      },
-      "bills": {
-        "500": 58.5,
-        "1000": 115.0,
-        "2000": 228.0
-      },
-      "term_months": 8.0,
-      "cancel_fee": 150.0,
-      "cancel_fee_per_month": false,
-      "renewable": 30.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://eflviewer.companionenergy.com/eflviewer.aspx?lang=SP&prodcode=CEPERK8&tdspcode=LPL&ppid=197902&logid=86781&filename=LPL_CEPERK8_20261101_0000_86781",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-35887",
-      "rep": "FRONTIER UTILITIES",
-      "product": "Frontier Power Saver 8",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.117,
-        "1000": 0.115,
-        "2000": 0.114
-      },
-      "bills": {
-        "500": 58.5,
-        "1000": 115.0,
-        "2000": 228.0
-      },
-      "term_months": 8.0,
-      "cancel_fee": 150.0,
-      "cancel_fee_per_month": false,
-      "renewable": 30.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=SP&prodcode=FPOWSVR08&tdspcode=LPL&ppid=197849&logid=86792&filename=LPL_FPOWSVR08_20261101_0000_86792",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-35911",
-      "rep": "GEXA ENERGY",
-      "product": "Gexa Eco Choice 8",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.117,
-        "1000": 0.115,
-        "2000": 0.114
-      },
-      "bills": {
-        "500": 58.5,
-        "1000": 115.0,
-        "2000": 228.0
-      },
-      "term_months": 8.0,
-      "cancel_fee": 150.0,
-      "cancel_fee_per_month": false,
-      "renewable": 100.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://eflviewer.gexaenergy.com/eflviewer.aspx?lang=SP&prodcode=GXAECOCHI8&tdspcode=LPL&ppid=197850&logid=86837&filename=LPL_GXAECOCHI8_20261101_0000_86837",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-35875",
-      "rep": "FRONTIER UTILITIES",
-      "product": "Frontier Power Saver 12",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.123,
-        "1000": 0.121,
-        "2000": 0.12
-      },
-      "bills": {
-        "500": 61.5,
-        "1000": 121.0,
-        "2000": 240.0
-      },
-      "term_months": 12.0,
-      "cancel_fee": 150.0,
-      "cancel_fee_per_month": false,
-      "renewable": 30.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=SP&prodcode=FPOWSVR12&tdspcode=LPL&ppid=197809&logid=86793&filename=LPL_FPOWSVR12_20261101_0000_86793",
+      "efl_url": null,
       "is_linear": true
     },
     {
@@ -2631,14 +3457,14 @@
         "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
       ],
       "rates": {
-        "500": 0.124,
-        "1000": 0.114,
-        "2000": 0.109
+        "500": 0.126,
+        "1000": 0.113,
+        "2000": 0.107
       },
       "bills": {
-        "500": 62.0,
-        "1000": 114.0,
-        "2000": 218.0
+        "500": 63.0,
+        "1000": 113.0,
+        "2000": 214.0
       },
       "term_months": 6.0,
       "cancel_fee": 15.0,
@@ -2646,174 +3472,6 @@
       "renewable": 100.0,
       "rate_type": "Fixed",
       "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=47982&ver=spanish",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-35768",
-      "rep": "Companion Energy",
-      "product": "Companion + Perks 12",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.123,
-        "1000": 0.121,
-        "2000": 0.12
-      },
-      "bills": {
-        "500": 61.5,
-        "1000": 121.0,
-        "2000": 240.0
-      },
-      "term_months": 12.0,
-      "cancel_fee": 150.0,
-      "cancel_fee_per_month": false,
-      "renewable": 30.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://eflviewer.companionenergy.com/eflviewer.aspx?lang=SP&prodcode=CEPERK12&tdspcode=LPL&ppid=197874&logid=86782&filename=LPL_CEPERK12_20261101_0000_86782",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-39000",
-      "rep": "Abundance Energy",
-      "product": "Straight Forward 36",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.145,
-        "1000": 0.14,
-        "2000": 0.137
-      },
-      "bills": {
-        "500": 72.5,
-        "1000": 140.0,
-        "2000": 274.0
-      },
-      "term_months": 36.0,
-      "cancel_fee": 200.0,
-      "cancel_fee_per_month": false,
-      "renewable": 26.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/document/efl/5ED73D79D54EA028E063E9F2000AF8EE?lang=es",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-38940",
-      "rep": "Abundance Energy",
-      "product": "Straight Forward 12",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.136,
-        "1000": 0.131,
-        "2000": 0.128
-      },
-      "bills": {
-        "500": 68.0,
-        "1000": 131.0,
-        "2000": 256.0
-      },
-      "term_months": 12.0,
-      "cancel_fee": 200.0,
-      "cancel_fee_per_month": false,
-      "renewable": 26.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/document/efl/5ED732A40DC34338E063E9F2000AA8EA?lang=es",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-38942",
-      "rep": "Abundance Energy",
-      "product": "Straight Forward 24",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.14,
-        "1000": 0.135,
-        "2000": 0.133
-      },
-      "bills": {
-        "500": 70.0,
-        "1000": 135.0,
-        "2000": 266.0
-      },
-      "term_months": 24.0,
-      "cancel_fee": 200.0,
-      "cancel_fee_per_month": false,
-      "renewable": 26.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://gb008a8dbfa8724-worx4uv1.adb.us-ashburn-1.oraclecloudapps.com/ords/worx4u/document/efl/5ED73B6C1CC48639E063E9F2000AB18E?lang=es",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-37965",
-      "rep": "FRONTIER UTILITIES",
-      "product": "Frontier Power Saver 3",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.112,
-        "1000": 0.11,
-        "2000": 0.109
-      },
-      "bills": {
-        "500": 56.0,
-        "1000": 110.0,
-        "2000": 218.0
-      },
-      "term_months": 3.0,
-      "cancel_fee": 150.0,
-      "cancel_fee_per_month": false,
-      "renewable": 30.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=SP&prodcode=FPOWSVR3&tdspcode=LPL&ppid=197814&logid=86791&filename=LPL_FPOWSVR3_20261101_0000_86791",
-      "is_linear": true
-    },
-    {
-      "plan_id": "ptc-37953",
-      "rep": "Companion Energy",
-      "product": "Companion Pro + Perks 3",
-      "reason_codes": [
-        "BASE_CHARGE"
-      ],
-      "verdicts": [
-        "Charges a flat monthly base fee on top of the rate \u2014 it quietly raises your real cost, and hits low-usage months hardest."
-      ],
-      "rates": {
-        "500": 0.112,
-        "1000": 0.11,
-        "2000": 0.109
-      },
-      "bills": {
-        "500": 56.0,
-        "1000": 110.0,
-        "2000": 218.0
-      },
-      "term_months": 3.0,
-      "cancel_fee": 150.0,
-      "cancel_fee_per_month": false,
-      "renewable": 30.0,
-      "rate_type": "Fixed",
-      "efl_url": "https://eflviewer.companionenergy.com/eflviewer.aspx?lang=SP&prodcode=CEPRPERK3&tdspcode=LPL&ppid=197884&logid=86780&filename=LPL_CEPRPERK3_20261101_0000_86780",
       "is_linear": true
     }
   ]
